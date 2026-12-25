@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSDR 2.6.1 硬件未决项测量 Checklist（G1 / G2 / M1–M3 / ZDH5438 EP）</title>
+<style>
+  @page { size: A4 portrait; margin: 6.5mm 8mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html, body {
+    margin: 0; padding: 0;
+    font-family: "Noto Sans CJK SC", "Microsoft YaHei", "PingFang SC", sans-serif;
+    color: #111; font-size: 7.6pt; line-height: 1.2;
+    font-variant-numeric: tabular-nums;
+  }
+  .no-print {
+    max-width: 190mm; margin: 6px auto; padding: 6px 10px;
+    background: #eef4ff; border: 1px solid #7aa5e8; font-size: 12px;
+  }
+  .no-print button { padding: 4px 14px; font-size: 12px; cursor: pointer; margin-left: 10px; }
+  @media print { .no-print { display: none !important; } }
+  .page1 { break-after: page; page-break-after: always; }
+  h1 { font-size: 12pt; margin: 0 0 1pt 0; text-align: center; }
+  .sub { text-align: center; font-size: 6.7pt; color: #333; margin-bottom: 1.5pt; }
+  h2 { font-size: 8.5pt; margin: 3.5pt 0 1.2pt 0; padding: 0.8pt 4pt; background: #dedede; border-left: 3pt solid #222; }
+  h3 { font-size: 7.8pt; margin: 2pt 0 1pt 0; }
+  p { margin: 0.8pt 0; }
+  ol, ul { margin: 0.5pt 0 1pt 0; padding-left: 11pt; }
+  li { margin: 0.3pt 0; }
+  table { width: 100%; border-collapse: collapse; table-layout: fixed; margin: 0.8pt 0 1.2pt 0; }
+  th, td { border: 0.55pt solid #333; padding: 1pt 2pt; vertical-align: top; word-wrap: break-word; overflow-wrap: break-word; }
+  th { background: #e6e6e6; font-weight: 700; text-align: center; vertical-align: middle; }
+  .meta td { padding: 1.3pt 2.5pt; font-size: 7.2pt; }
+  .safety { border: 1pt solid #000; background: #f5f5f5; padding: 2pt 4pt; margin: 1.5pt 0; font-size: 7.2pt; line-height: 1.18; }
+  .safety .t { font-weight: 700; font-size: 7.6pt; }
+  .small { font-size: 7.1pt; }
+  .b { font-weight: 700; }
+  code { font-family: "Noto Sans Mono CJK SC", Consolas, monospace; font-size: 6.7pt; }
+  .ctr { text-align: center; vertical-align: middle; }
+  .g2tab { font-size: 7.5pt; line-height: 1.22; }
+  .g2tab th, .g2tab td { padding: 1.3pt 2pt; }
+  .keycol { background: #f2f2f2; }
+  .mtx td { height: 5.2mm; vertical-align: middle; font-size: 7.3pt; padding: 0.6pt 2pt; }
+  .mtx th { font-size: 6.9pt; padding: 1pt 1.5pt; line-height: 1.15; }
+  .mtx td.net { font-size: 6.7pt; color: #222; }
+  .foot { margin-top: 1pt; font-size: 6.5pt; color: #444; text-align: right; }
+  .ascii { font-family: "Noto Sans Mono CJK SC", monospace; font-size: 6.4pt; white-space: pre; line-height: 1.08; text-align: left; display: inline-block; }
+  .kv { display: inline-block; min-width: 10mm; border-bottom: 0.6pt solid #333; height: 2.6mm; }
+</style>
+</head>
+<body>
+
+<div class="no-print">
+  打印说明：按 Ctrl+P（或点右侧按钮），纸张选 A4、缩放 100%、边距选“默认”（CSS 已设上下 6.5 mm / 左右 8 mm），勾选“背景图形”可保留灰底（不勾也不影响阅读）。
+  <button onclick="window.print()">立即打印 / 另存为 PDF</button>
+</div>
+
+<!-- ==================== 第 1 页 ==================== -->
+<section class="page1">
+  <h1>PSDR 2.6.1 硬件未决项测量 Checklist</h1>
+  <div class="sub">G1（U304 身份）｜ G2（+5V 供电链 / 偏置 / 阻值 / 3V3）｜ M1–M3（U16/U24/U30 通断矩阵）｜ ZDH5438 EP 原厂确认</div>
+
+  <table class="meta">
+    <tr>
+      <td style="width:24%">板编号/版本：__________</td>
+      <td style="width:24%">测试日期：____年__月__日</td>
+      <td style="width:25%">测试人/复核人：________</td>
+      <td style="width:27%">环境温度：____ ℃　湿度：____%</td>
+    </tr>
+    <tr>
+      <td colspan="2">U304：<b>□ 已贴</b>　<b>□ 未贴(DNP)</b>　｜　U16/24/30：<b>□ 已贴</b>　<b>□ 未贴(DNP)</b></td>
+      <td colspan="2">VDDBG 铜/飞线修复：□ 有　□ 无　｜　固件 commit：________</td>
+    </tr>
+  </table>
+
+  <h2>一、目的、所需工具与安全注意</h2>
+  <p>目的：不改板/不改固件，采集替代选型（U304→ZDH3020/GALI-4+，U16/24/30→ZDH5438）与原理图落地缺证：U304 真实型号（G1）、供电链与阻值口径（G2）、三片 DPDT 原脚映射（M1–M3）、ZDH5438 裸焊盘工艺（EP）。<b>只填实测值；未测/不适用写 N/A 并注明原因，不填猜测值。</b></p>
+  <p><b>所需工具</b>：万用表（DC mV 电压档、200 Ω/2 kΩ 电阻档，两台更佳）；可调电源（3.30 V、限流 ≤20 mA）或板载 3.3 V（测试盘 <code>3V3D</code>）；放大镜（≥10×）或手机微距（配侧照灯）；特尖表笔（0.2–0.5 mm）2 支、普通表笔、夹子线；<b>10 kΩ 电阻 2 只</b>、<b>1 kΩ 电阻 2 只</b>；<b>50 Ω 假负载或 ≥30 dB 衰减器+频谱仪</b>；可选红外测温枪/热像仪、异丙醇棉签。</p>
+
+  <div class="safety">
+    <div class="t">安全注意（违反任何一条立即断电停止）</div>
+    <ol style="margin-top:0.5pt">
+      <li><b>断电测阻值</b>：用 Ω/蜂鸣/二极管档前必须拔 USB、断电池，等 ≥30 s 并测被测点电压 <b>&lt;0.2 V</b>；严禁带电测电阻。</li>
+      <li><b>上电测电压</b>：先确认表在电压档再上电；单手测、先断电点稳细表笔再上电。QFN 焊盘仅 0.25 mm 宽（间距 0.5 mm），防滑针短相邻脚。</li>
+      <li><b>严禁外部电源硬顶 MCU 推挽输出</b>：给 A/B 外加 0/3.3 V 时须保持 <code>NRST</code> 短 <code>GND</code>（MCU 复位 GPIO 高阻），控制线<b>串 1 kΩ 保护电阻</b>、电源限流 ≤20 mA、共地。</li>
+      <li><b>U304 加电严禁接天线</b>：原机 U304 加电有 <b>2.547 GHz、+8…+10 dBm 寄生自激</b>。U304 加电时端口只接 <b>50 Ω 假负载</b>或经 <b>≥30 dB 衰减</b>接仪器；低驱动、秒级短时测，电流突增/异味即断电。</li>
+      <li><b>隔直电容隔开直流</b>：RF 脚外串 100 nF 电容，直流测量须在<b>芯片焊盘或电容靠开关侧</b>（隔电容测远端永远开路）；<b>上电测 RF 通断禁用欧姆档</b>，用本文 10 kΩ 分压电压法。</li>
+    </ol>
+  </div>
+
+  <h2>二、G1：U304 丝印读取方法与判定</h2>
+  <p><b>位置</b>：U304 在 <b>B.Cu 背面</b>，板坐标 <b>(10.160, 45.974) mm</b>（贴装表口径），SOT-89；封装名 <code>MMIC-AMP_HMC482ST</code> 为残留名非证据。<b>步骤</b>：① 断电拆遮挡，异丙醇轻擦顶面（有厚漆记“涂层”勿刮）；② 光源斜 45° 侧照防反光，拍 5–8 张微距；③ 逐字抄第 1、2 行与厂标，认不出的字画“□”不脑补。</p>
+  <table>
+    <tr>
+      <th style="width:26%">实读特征</th>
+      <th style="width:19%">倾向判定</th>
+      <th style="width:55%">资料供电参数（仅作偏置参考，不作身份证据）</th>
+    </tr>
+    <tr>
+      <td>含 <code>SXB</code>/<code>2089</code> 或 RFMD/Qorvo 打标</td>
+      <td class="ctr"><b>SXB-2089Z</b><br><span class="small">（BOM 链接/#13 指向）</span></td>
+      <td>镜像 DS110610（原厂 PDF 未取到）：5–2500 MHz；<code>Vs=8V</code>、<code>Rbias=20Ω</code>、<code>Vdevice=5.2V</code>、<code>ID=120–150mA</code>，需外接隔直。本板 ~5 V（串 R12=10Ω）<b>低于测试条件</b>。</td>
+    </tr>
+    <tr>
+      <td>含 <code>482</code>/<code>H482</code> 或 Hittite/ADI 打标</td>
+      <td class="ctr"><b>HMC482ST89</b><br><span class="small">（同残留封装名）</span></td>
+      <td>SiGe DC–5 GHz、增益 ~20 dB；供电 <b>+6…+12 V（~110 mA）</b>、P1dB ~+22 dBm；ADI 确认 Obsolete。本板 5 V <b>低于 6 V 下限</b>。</td>
+    </tr>
+    <tr>
+      <td>其它型号 / 磨损不可读</td>
+      <td class="ctr"><b>其它 / 不可读</b></td>
+      <td>7.1 MHz 增益与 2.547 GHz 自激兼容两种件，<b>RF 曲线不能区分身份</b>；以丝印+照片为主证据，G2 直流电压仅作旁证。</td>
+    </tr>
+  </table>
+  <table>
+    <tr>
+      <th style="width:16%">第1行字符</th>
+      <th style="width:13%">第2行</th>
+      <th style="width:13%">厂标</th>
+      <th style="width:28%">状态与照片号</th>
+      <th style="width:30%">判定勾选与记录人</th>
+    </tr>
+    <tr style="height:7.5mm">
+      <td></td><td></td><td></td>
+      <td class="small">□清晰 □磨损 □漆 □重焊<br>照片号：______</td>
+      <td class="small">□SXB-2089Z □HMC482 □其它/不可读<br>记录人/日期：________</td>
+    </tr>
+  </table>
+
+  <h2>三、G2：电源轨、压降温升、偏置点、阻值与 3V3 轨测量</h2>
+  <p class="small"><b>测前记录控制电平</b>：<code>5V_REG_ENABLE</code>（<code>U121.1</code>）＝<span class="kv"></span>V（<b>高≈3V=升压开</b>）；<code>AMP_POWER</code>（<code>U121.2</code>）＝<span class="kv"></span>V（<b>低≈0V=Q5开；高=Q5关</b>）。“GND”指测试盘 <code>GND</code>（84.56, 11.96）或就近地铜；电压项全用 <b>DC 电压档</b>。建议现场先做末尾 3 行断电测阻。</p>
+  <table class="g2tab">
+    <tr>
+      <th style="width:11%">测量项</th>
+      <th style="width:23%">测点（网 / 位置 / mm）</th>
+      <th style="width:19%">工况操作</th>
+      <th style="width:30%">预期值 / 判定标准</th>
+      <th style="width:17%">记录栏</th>
+    </tr>
+    <tr>
+      <td class="b">G2-1<br>+5V_BOOST 空载</td>
+      <td><b><code>5VBST</code></b> 盘（<code>+5V_BOOST</code>，40.77, 54.99）→ <code>GND</code></td>
+      <td>开升压（LPF=0 dB 或控制台 <code>l1</code>），Q5 关。记 LPF 档（LPF 支路经 Q208 亦取电）。</td>
+      <td>标称 5 V，参考计算约 <b>4.94 V</b>；偏离超 ±0.2 V 查 U85(ADP1613)。</td>
+      <td>_____ V<br><span class="small">LPF：___</span></td>
+    </tr>
+    <tr>
+      <td class="b">G2-2<br>+5V_AMP 空(关)</td>
+      <td><code>L19.2</code> 或 <code>R12.1</code>（<code>+5V_AMP</code>）→ <code>GND</code></td>
+      <td>同 G2-1（<code>AMP_POWER</code> 高，Q5 关）。</td>
+      <td>应近 <b>0 V</b>（&lt;0.3 V）。<b>&gt;4 V 判 Q5 击穿短路，禁带载。</b></td>
+      <td>_____ V</td>
+    </tr>
+    <tr>
+      <td class="b">G2-3a<br>+5V_AMP 空(开)</td>
+      <td>同 G2-2（勿点 C7/C8 接地脚）</td>
+      <td>升压开、<code>AMP_POWER</code> &lt;0.4 V（Q5 开），无 RF 驱动。</td>
+      <td>U304 <b>未贴</b>仅 R6+R14(168–248Ω) 负载：约 <b>4.5–4.8 V</b>；<b>已贴</b>静态流压降后约 3.6–4.4 V 量级。</td>
+      <td>_____ V<br><span class="small">AMP_P:_V</span></td>
+    </tr>
+    <tr>
+      <td class="b">G2-3b<br>+5V_AMP 带载</td>
+      <td>同 G2-2</td>
+      <td>U304 未贴填 N/A。<b>接假负载/≥30 dB 衰减</b>，短促加档（记命令）。</td>
+      <td><b>&lt;3.0 V 低于 ZDH3020 下限(3–8V)</b>；3.8–4.5 V 低于 5 V 测试点，P1dB 须实测。</td>
+      <td>_____ V<br><span class="small">命令：___</span></td>
+    </tr>
+    <tr>
+      <td class="b">G2-4<br>Q5 压降</td>
+      <td><code>5VBST</code> 与 <code>R12.2</code> 分别对 <code>GND</code> 相减（Q5.2−Q5.3）</td>
+      <td>空载、带载各记一次；顺带测 Q5.1 栅压。</td>
+      <td>导通压降小（Rds(on) 0.2–0.5Ω，100 mA 约 <b>20–50 mV</b>）。&gt;0.2–0.3 V 查栅源压差≥3V 或导通异常。</td>
+      <td class="small">空__mV 载__mV<br>栅压__V</td>
+    </tr>
+    <tr>
+      <td class="b">G2-5<br>R12 压降/流</td>
+      <td><code>R12.1</code> 与 <code>R12.2</code> 对 <code>GND</code> 电压之差（10 Ω，1/4 W）</td>
+      <td>空载、带载读取，按 <code>I=V_R12/R12实测</code> 换算。</td>
+      <td>每 100 mA 压降 <b>1.0 V</b>。未 DNP R6 时含分压支流（≠器件本体流）。&gt;1.6 V(&gt;160 mA) 断电查。</td>
+      <td class="small">空__V(~_mA)<br>载__V(~_mA)</td>
+    </tr>
+    <tr>
+      <td class="b">G2-6<br>R12/Q5 温升</td>
+      <td>红外测 <code>R12</code>（0603）、<code>Q5</code>（SOT-23）本体</td>
+      <td>带载上电 10 s、30 s 记（环境温 __℃）；无枪禁手摸。</td>
+      <td>R12 额定 0.25 W（130 mA 约 0.17 W）。<b>&lt;70 ℃ 且趋稳合格</b>；&gt;80 ℃/快升/异味即断电改供电。</td>
+      <td class="small">R12:__/___℃<br>Q5:__/___℃</td>
+    </tr>
+    <tr>
+      <td class="b">G2-7<br>BIAS/pin1</td>
+      <td><b><code>BIAS</code></b> 盘（<code>RF_AMP_IN</code>，12.19, 49.78）→ <code>GND</code> 或 <code>C13.2</code>（非 C13.1）</td>
+      <td>记 Q5 关、Q5 开空载、带载三态。</td>
+      <td>未贴空载 <code>V≈V轨×R14/(R6+R14)</code>：R6=180Ω、R14=68Ω 时系数 <b>0.274</b>(≈1.29V)；R6=100Ω 时 <b>0.405</b>(≈1.90V)——<b>反证 R6</b>（异常查 L11）。</td>
+      <td class="small">关__/空__/载_V<br>推R6≈__Ω</td>
+    </tr>
+    <tr>
+      <td class="b">G2-8<br>pin3 电压</td>
+      <td><code>L19.1</code> 或 <code>C305.2</code>（靠 U304 侧，非 C305.1）→ <code>GND</code>（<code>RF_AMP_OUT</code>）</td>
+      <td>断电通断认准 L19 靠 U304 端；记空载、带载。</td>
+      <td>比 V(+5V_AMP) 低几十 mV（L19 DCR 压降）；差 &gt;0.3 V 查虚焊。目标：ZDH3020 5V(3–8)；SXB 测 5.2V；HMC482 需 6–12V。</td>
+      <td class="small">空___V 载___V<br>与轨差__mV</td>
+    </tr>
+    <tr>
+      <td class="b">G2-9a<br>+3V3_CPU</td>
+      <td><b><code>3V3D</code></b> 盘（<code>+3V3_CPU</code>，60.96, 52.45）→ <code>GND</code></td>
+      <td>正常上电读（开关控制轨/MCU 数字轨），记 min/max。</td>
+      <td>理论 <b>2.898V</b>(383K) 或 <b>3.012V</b>(402K)（450K→3.3V；曾粗测 3.25V）；&lt;2.85 或 &gt;3.5V 异常。ZDH5438 高电平≥1.8V 余量足；原片≥2.9V 余量薄。</td>
+      <td>_____ V<br><span class="small">min/max:__/__</span></td>
+    </tr>
+    <tr>
+      <td class="b">G2-9b<br>+3V3</td>
+      <td><b><code>3V3A</code></b> 盘（<code>+3V3</code>，53.59, 59.94）→ <code>GND</code></td>
+      <td>同次上电测，与 3V3D 对比。</td>
+      <td>应约 <b>3.3 V</b>；与 3V3D 差 &gt;0.1 V 时记录核查两路稳压。</td>
+      <td>_____ V</td>
+    </tr>
+    <tr>
+      <td class="b">G2-10<br>R6 (断电)</td>
+      <td><code>R6.2</code>(<code>+5V_AMP</code>)↔<code>R6.1</code>(中点 <code>$$$31361</code>)</td>
+      <td><b>断电&lt;0.2V</b>；优先抬脚/拆测；在路等电容充电稳定。</td>
+      <td><b>BOM 180Ω / 板文件 100Ω</b>：判哪个 ±5% 档，与 G2-7 分压比互证；换 ZDH3020 均 DNP。</td>
+      <td class="small">在路__Ω/拆__Ω<br>□100R □180R</td>
+    </tr>
+    <tr>
+      <td class="b">G2-11<br>R14 (断电)</td>
+      <td><code>R14.1</code>(<code>GND</code>)↔<code>R14.2</code>(<code>$$$31361</code>)</td>
+      <td><b>断电&lt;0.2V</b>；一端接地，在路偏差大时抬地端测。</td>
+      <td><b>BOM 68Ω</b>（冲突项以实测记录）：判与 68Ω(±5%) 是否一致，不符照记不擅改。</td>
+      <td class="small">在路__Ω/拆__Ω<br>□符合 □实测_</td>
+    </tr>
+    <tr>
+      <td class="b">G2-12<br>R113 (断电)</td>
+      <td><code>R113.1</code>(<code>+3V3_CPU</code>)↔<code>R113.2</code>(FB <code>$$$24763</code>)</td>
+      <td><b>断电&lt;0.2V</b>；高阻在路易漂，建议抬脚测。</td>
+      <td><b>BOM 402K / 板文件 383K</b>（R112=100K）：用 <code>0.6×(1+R/100k)</code> 验算须与 G2-9a 实测自洽（&lt;3%）。</td>
+      <td class="small">在路__K/拆__K<br>算_V/实测_V</td>
+    </tr>
+  </table>
+  <div class="foot">PSDR 2.6.1 未决测量 Checklist ｜ 第 1 页 / 共 2 页（第 2 页续：M1–M3 通断矩阵与映射换算、ZDH5438 EP 确认）</div>
+</section>
+
+<!-- ==================== 第 2 页 ==================== -->
+<section class="page2">
+  <table class="meta">
+    <tr>
+      <td style="width:36%">板编号（同第 1 页）：____________</td>
+      <td style="width:32%">测试人：________　日期：________</td>
+      <td style="width:32%">顺序建议：先断电基线 → 上电 M1–M3</td>
+    </tr>
+  </table>
+
+  <h2 style="margin-top:2pt">四、M1–M3：三片 DPDT 断电与上电（A/B 加 0 / 3.3 V）通断矩阵</h2>
+  <p class="small"><b>前提</b>：仅当 <b>U16、U24、U30 均已贴装</b>时有效（未贴板无芯片内部开关，全表填 N/A）。三片在 Top 正面 <code>x=16.002 mm</code> 一列：<b>U16</b> y=44.958（A/B=<code>AMP_SWITCH_A/B</code>）、<b>U24</b> y=36.830（<code>IMP_BRIDGE_</code>）、<b>U30</b> y=28.702（<code>TX_RF_SWITCH_A/B</code>）。<b>A=原 pin3，B=原 pin7</b>。外部网：<b>U16</b> 10→C303(天线)、12→C13(放大入)、4→C305(放大出)、6→C21(去U24)；<b>U24</b> 10→C21、12→C20(桥入)、4→C26(桥出)、6→C27(去U30)；<b>U30</b> 10→C27、4→C35(去混频L39)、12→C306(RF_REF/VNA-OUT)、<b>6→PCB无铜(NC)</b>。</p>
+
+  <table>
+    <tr>
+      <td style="width:66%; padding:1.2pt 2.2pt; font-size:7pt; line-height:1.18;">
+        <b>① 脚号自校验</b>：断电 Ω 档找出 <b>6 个对 GND ≈0 Ω 脚</b>（原脚 1,2,5,8,9,11）定方向，勿死记方位：<code>G-G-非G</code> 对边非 GND 端头脚＝<b>3(A)</b>、<b>7(B)</b>；<code>非G-G-非G</code> 两边为 RF 脚（角邻关系：3–4、6–7、9–10、12–1）。中心 13 为 GND。<br>
+        <b>② 电容代测点</b>（铜直连电容靠开关侧；<b>U30 pin6 无电容点本体</b>）：U16: 10-C303侧(背)、12-C13.1(正)、4-C305侧(背)、6-C21.1(正)；U24: 10-C21.2、12-C20.1、4-C26.1、6-C27.1(正)；U30: 10-C27.2、4-C35.2(正)、12-C306侧(背)。
+      </td>
+      <td style="width:35%; padding:1.5pt 2pt; text-align:center;">
+        <div class="ascii">  12(G)  11(G)  10(RF)
+ 1(G)               9(G)
+ 2(G)    13(G)       8(G)
+ 3(A)               7(B)
+   4(RF)  5(G)     6(RF)
+(脚号示意，以 G 实测为准)</div>
+      </td>
+    </tr>
+  </table>
+
+  <ol style="margin:0.6pt 0; padding-left:11pt; font-size:7pt; line-height:1.18;">
+    <li><b>断电基线（第 3 列）</b>：拔 USB/电池、&lt;0.2V，A、B 接 GND。用 <b>200 Ω 档</b>正反向测：<b>双向 &lt;50 Ω</b> 记 C（或写 Ω 值）；单向几百 Ω 反向开路记 <code>D</code>（二极管）；双向 &gt;100 kΩ/OL 记 <code>O</code>。</li>
+    <li><b>上电加 0/3.3V 接线</b>：整板正常上电，短接 <code>NRST</code> 盘（68.33, 3.05）或按住 <code>RST</code> 键对 <code>GND</code> 保持 MCU 复位（GPIO 高阻）。A、B 各经 <b>1 kΩ 电阻</b>接 3.30V（限流 20mA 共地或 <code>3V3D</code>）或 GND；<b>换组合先撤跳线</b>。实测：0V档=__V，3.3V档=__V（未钳位）。</li>
+    <li><b>上电 RF 通断：10 kΩ 分压+电压档（禁欧姆档）</b>：两支串 <b>10 kΩ</b> 测试笔 <code>T_H</code>（夹 3.3V/<code>3V3D</code>）与 <code>T_L</code>（夹 GND）点住 P、Q 不动，万用表 <b>DC 2V/20V 档</b>读 V_P、V_Q：<b>导通 C</b>＝|V_P−V_Q|&lt;0.05V 且均在中点电位（约 1.5–1.7V）；<b>断开 O</b>＝|V_P−V_Q|&gt;2.0V（一近 3.3V 一近 0V）；<b>其余记 ? 并填电压</b>。</li>
+  </ol>
+
+  <table class="mtx">
+    <tr>
+      <th style="width:12.5%">开关/原脚对</th>
+      <th style="width:21.5%">外部网络（备查）</th>
+      <th style="width:14%">断电 A0,B0<br>(Ω / D / O)</th>
+      <th style="width:12%">上电 A0 B0<br>(0 / 0)</th>
+      <th style="width:14%" class="keycol">上电 A3.3V B0<br>(1 / 0) 态1</th>
+      <th style="width:14%" class="keycol">上电 A0 B3.3V<br>(0 / 1) 态2</th>
+      <th style="width:12%">上电 A3.3 B3.3<br>(1 / 1)</th>
+    </tr>
+    <tr><td class="b">U16　10–6</td><td class="net">天线(C303) ↔ 去U24(C21)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U16　10–12</td><td class="net">天线(C303) ↔ 放大入(C13)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U16　10–4</td><td class="net">天线(C303) ↔ 放大出(C305)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U16　6–12</td><td class="net">去U24(C21) ↔ 放大入(C13)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U16　6–4</td><td class="net">去U24(C21) ↔ 放大出(C305)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U16　12–4</td><td class="net">放大入(C13) ↔ 放大出(C305)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U24　10–6</td><td class="net">去U16(C21) ↔ 去U30(C27)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U24　10–12</td><td class="net">去U16(C21) ↔ 桥入(C20)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U24　10–4</td><td class="net">去U16(C21) ↔ 桥出(C26)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U24　6–12</td><td class="net">去U30(C27) ↔ 桥入(C20)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U24　6–4</td><td class="net">去U30(C27) ↔ 桥出(C26)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U24　12–4</td><td class="net">桥入(C20) ↔ 桥出(C26)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U30　10–6</td><td class="net">去U24(C27) ↔ NC脚(pin6)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U30　10–12</td><td class="net">去U24(C27) ↔ RF_REF(C306)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U30　10–4</td><td class="net">去U24(C27) ↔ 混频(C35/L39)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U30　6–12</td><td class="net">NC脚(pin6) ↔ RF_REF(C306)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U30　6–4</td><td class="net">NC脚(pin6) ↔ 混频(C35/L39)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+    <tr><td class="b">U30　12–4</td><td class="net">RF_REF(C306) ↔ 混频(C35/L39)</td><td></td><td></td><td class="keycol"></td><td class="keycol"></td><td></td></tr>
+  </table>
+
+  <p style="margin-top:1pt; font-size:7pt; line-height:1.18"><b>由实测矩阵换算 ZDH5438（ANT1/ANT2/RX/TX）引脚接法</b>：<b>① 自检</b>：<code>1/0</code>、<code>0/1</code> 两列各含 <b>2 条不相交 C 边</b>并覆盖 4 原 RF 脚（4,6,10,12；U30 pin6 内部端子仍在），不符查短搭/脚号。<b>② 控制 D4</b>：原 A(pin3网)→新 <b>V1(pin5)</b>，原 B(pin7网)→新 <b>V2(pin2)</b>；新片固定配对 <b>10 态通 1–4、3–6；01 态通 1–6、3–4</b>。<br>
+  <b>③ 公式</b>：实测 <code>1/0</code> 列两条导通对 <code>{x–y}</code>、<code>{z–w}</code>（原脚号）→ <b>新 pin1←x 网、pin4←y 网、pin3←z 网、pin6←w 网</b>（两对整体对调等价，对内不可错配）。<b>交叉验证</b>：新片 0/1 态应自动通原 <code>{x–w}</code>、<code>{z–y}</code>，须与实测 0/1 列一致，否则停查。<br>
+  <b>④ U30（pin6 外部 NC）速算</b>：<code>1/0</code> 列中与 <b>pin6 导通的真网脚</b>记为 <code>M6</code>（另两个真网脚为 <code>T1、T2</code>）→ <b>新 pin3＝NC、新 pin6←M6 网；新 pin1←T1 网、新 pin4←T2 网</b>（此时 1/0 态通 T1–T2、0/1 态通 T1–M6；T1/T2 对调即换通路，按期望功能定）。</p>
+
+  <table>
+    <tr>
+      <th style="width:8%">位号</th>
+      <th style="width:18%">新 pin1(ANT1)<br>接原脚号/外部网</th>
+      <th style="width:18%">新 pin4(RX)<br>接原脚号/外部网</th>
+      <th style="width:18%">新 pin3(ANT2)<br>接原脚号/外部网</th>
+      <th style="width:18%">新 pin6(TX)<br>接原脚号/外部网</th>
+      <th style="width:20%">核对勾选</th>
+    </tr>
+    <tr style="height:5.5mm">
+      <td class="b ctr">U16</td><td></td><td></td><td></td><td></td>
+      <td class="small">V1/V2□　0/1吻合□</td>
+    </tr>
+    <tr style="height:5.5mm">
+      <td class="b ctr">U24</td><td></td><td></td><td></td><td></td>
+      <td class="small">V1/V2□　0/1吻合□</td>
+    </tr>
+    <tr style="height:5.5mm">
+      <td class="b ctr">U30</td><td></td><td></td><td></td><td></td>
+      <td class="small">V1/V2□　NC已标□</td>
+    </tr>
+  </table>
+
+  <h2>五、ZDH5438 裸焊盘（EP）向原厂确认清单</h2>
+  <p class="small" style="font-size:6.9pt">依据：<code>ZDH5438_v1.2.0.pdf</code> p.8 有中央裸焊盘（标称 <code>D1=0.70×E1=1.20 mm</code>），但 p.1 脚表仅 1–6、p.6 未画、p.8 无 PCB 焊盘外延尺寸（焊端 L 仅 0.17 mm）。对象：<b>北京中电宏业</b>（sales@cemaxrf.com / 010-88420275 / www.cemaxrf.com）。</p>
+  <table style="font-size:7.1pt; line-height:1.16">
+    <tr>
+      <th style="width:4%">#</th>
+      <th style="width:38%">待确认问题（含依据）</th>
+      <th style="width:27%">设计影响 / 判定要点</th>
+      <th style="width:31%">原厂答复记录（数值/页码）</th>
+    </tr>
+    <tr>
+      <td class="ctr">1</td>
+      <td><b>EP 电气属性与接地</b>：是否接芯片 GND？是否必须焊地？能否悬空不接？有无禁接电位？</td>
+      <td>定 EP 网络与符号脚（拟接 GND；符号 pin7 GND/EP 对应封装焊盘 7）。</td>
+      <td style="height:5mm"></td>
+    </tr>
+    <tr>
+      <td class="ctr">2</td>
+      <td><b>EP 与 RF 回流</b>：RF 地回流是否依赖 EP？手册 68–72 dB 隔离测试板 EP 怎么接地？</td>
+      <td>评估 HF 隔离/插损对 EP 接地完整性的敏感度。</td>
+      <td style="height:5mm"></td>
+    </tr>
+    <tr>
+      <td class="ctr">3</td>
+      <td><b>推荐 PCB Land Pattern</b>：官方图纸/Gerber：6 外周焊盘宽×长与中心坐标、EP 焊盘尺寸、阻焊外扩/最小桥。</td>
+      <td>定 <code>.pretty</code> 焊盘尺寸坐标/阻焊；L 仅 0.17 mm 需外延长供爬锡。</td>
+      <td style="height:5mm"></td>
+    </tr>
+    <tr>
+      <td class="ctr">4</td>
+      <td><b>推荐钢网开口</b>：钢网厚度？外周是否缩孔？EP 整片还是分格开窗（面积比多少）？</td>
+      <td>防 EP 锡多致 DFN 浮高、短焊端虚焊/连锡。</td>
+      <td style="height:5mm"></td>
+    </tr>
+    <tr>
+      <td class="ctr">5</td>
+      <td><b>接地过孔要求</b>：EP 下过孔数/位置、孔径盘径？要 VIPPO 塞孔还是盖油？盘中孔钢网避让/阶梯钢网？</td>
+      <td>核是否超本板工艺（最小钻约 0.356 mm）：小孔塞孔会升级报价。</td>
+      <td style="height:5mm"></td>
+    </tr>
+    <tr>
+      <td class="ctr">6</td>
+      <td><b>湿敏与回流工艺</b>：MSL 等级、峰值温度/曲线、焊膏类型（SAC305?）、EP 焊膏体积目标、是否用 underfill。</td>
+      <td>控底间隙（A1 仅 0–0.05 mm）防倾斜；评估 1.5 mm 封装返修难度。</td>
+      <td style="height:5mm"></td>
+    </tr>
+    <tr>
+      <td class="ctr">附</td>
+      <td><b>（非 EP 附问）00/11 与输入电流</b>：仅列 10/01；<code>V1=V2=0/1</code> 通路状态？需互补（交叠要求）？输入电流(µA)？</td>
+      <td>定上电复位/切换瞬态是否误通短路；核串 1 kΩ 电阻后高电平压降。</td>
+      <td style="height:5mm"></td>
+    </tr>
+  </table>
+
+  <h3 style="margin-top:2pt">六、测后结论汇总（回填选型与原理图负责人）</h3>
+  <table class="small" style="margin-bottom:0.5pt">
+    <tr>
+      <td style="width:50%; height:6.5mm">G1：U304＝___________（照片号____）<br>G2：□ 原轨可供 ZDH3020　□ 需改 R12/支路　□ GALI-4+ 不够</td>
+      <td style="width:50%">+5V_BOOST __V｜+5V_AMP 载 __V｜R12 温 __℃｜R6 __Ω｜R14 __Ω｜R113 __kΩ｜3V3D __V｜BIAS 空 __V｜pin3 载 __V</td>
+    </tr>
+    <tr>
+      <td colspan="2" style="height:6mm">未决风险/复测项：____________________________________________________________　测试人签字：________</td>
+    </tr>
+  </table>
+  <div class="foot">PSDR 2.6.1 未决测量 Checklist ｜ 第 2 页 / 共 2 页 · 依据：PSDR master c34afeb 网表/坐标、fork next rev-B 工单 §8 与 ZDH5438 V1.2.0 手册</div>
+</section>
+
+</body>
+</html>
