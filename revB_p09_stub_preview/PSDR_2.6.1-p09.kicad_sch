@@ -1,0 +1,6524 @@
+(kicad_sch
+	(version 20250610)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "f80dc095-6269-521f-9418-d2516e9f1a06")
+	(paper "User" 558.8000 431.8000)
+	(title_block
+		(title "PSDR 2.6.1 - PDF page 9: RF front end")
+		(date "2026-10-31")
+		(rev "generated")
+		(comment 1 "Netlist: Hardware/PSDR.asc (PADS Layout ASCII, upstream 468dc41)")
+		(comment 2 "Placement: Hardware/PSDR_2.6.1_Schematic_2016-07-31.pdf page 9")
+		(comment 3 "Connectivity is carried by global labels; original wiring is in the PDF")
+	)
+	(lib_symbols
+		(symbol "PSDR_2.6.1:AD8302"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.0000 12.7000 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "AD8302"
+				(at 0.0000 -12.7000 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type AD8302"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "AD8302_0_1"
+				(rectangle (start -7.6200 10.1600) (end 7.6200 -10.1600)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "AD8302_1_1"
+				(pin passive line
+					(at -11.4300 7.6200 0)
+					(length 3.81)
+					(name "COMM1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 5.0800 0)
+					(length 3.81)
+					(name "INPA" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 2.5400 0)
+					(length 3.81)
+					(name "OFSA" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 0.0000 0)
+					(length 3.81)
+					(name "VPOS" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 -2.5400 0)
+					(length 3.81)
+					(name "OFSB" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 -5.0800 0)
+					(length 3.81)
+					(name "INPB" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 -7.6200 0)
+					(length 3.81)
+					(name "COMM2" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 7.6200 180)
+					(length 3.81)
+					(name "MFLT" (effects (font (size 1.27 1.27))))
+					(number "14" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 5.0800 180)
+					(length 3.81)
+					(name "VMAG" (effects (font (size 1.27 1.27))))
+					(number "13" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 2.5400 180)
+					(length 3.81)
+					(name "MSET" (effects (font (size 1.27 1.27))))
+					(number "12" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 0.0000 180)
+					(length 3.81)
+					(name "VREF" (effects (font (size 1.27 1.27))))
+					(number "11" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 -2.5400 180)
+					(length 3.81)
+					(name "PSET" (effects (font (size 1.27 1.27))))
+					(number "10" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 -5.0800 180)
+					(length 3.81)
+					(name "VPHS" (effects (font (size 1.27 1.27))))
+					(number "9" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 -7.6200 180)
+					(length 3.81)
+					(name "PFLT" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:BALUN_1-2_WBC2-1TL"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at 0.0000 7.6200 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "BALUN_1-2_WBC2-1TL"
+				(at 0.0000 -7.6200 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type BALUN_1-2_WBC2-1TL"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "BALUN_1-2_WBC2-1TL_0_1"
+				(rectangle (start -3.8100 5.0800) (end 3.8100 -5.0800)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "BALUN_1-2_WBC2-1TL_1_1"
+				(pin passive line
+					(at -7.6200 2.5400 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -7.6200 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -7.6200 -2.5400 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 2.5400 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 -2.5400 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:CAP_0603"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "CAP_0603"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type CAP_0603"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "CAP_0603_0_1"
+				(rectangle (start -3.8100 2.5400) (end 3.8100 -2.5400)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "CAP_0603_1_1"
+				(pin passive line
+					(at -7.6200 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:CSM-X5R-47U-20P-6V3-0805"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "CSM-X5R-47U-20P-6V3-0805"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type CSM-X5R-47U-20P-6V3-0805"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "CSM-X5R-47U-20P-6V3-0805_0_1"
+				(rectangle (start -3.8100 2.5400) (end 3.8100 -2.5400)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "CSM-X5R-47U-20P-6V3-0805_1_1"
+				(pin passive line
+					(at -7.6200 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:IND_SMT_220UH_SRN4018-221M"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "L"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "IND_SMT_220UH_SRN4018-221M"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type IND_SMT_220UH_SRN4018-221M"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "IND_SMT_220UH_SRN4018-221M_0_1"
+				(rectangle (start -3.8100 2.5400) (end 3.8100 -2.5400)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "IND_SMT_220UH_SRN4018-221M_1_1"
+				(pin passive line
+					(at -7.6200 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:MMIC-AMP_HMC482ST"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.0000 6.3500 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "MMIC-AMP_HMC482ST"
+				(at 0.0000 -6.3500 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type MMIC-AMP_HMC482ST"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "MMIC-AMP_HMC482ST_0_1"
+				(rectangle (start -7.6200 3.8100) (end 7.6200 -3.8100)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "MMIC-AMP_HMC482ST_1_1"
+				(pin passive line
+					(at -11.4300 1.2700 0)
+					(length 3.81)
+					(name "RFOUT" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -11.4300 -1.2700 0)
+					(length 3.81)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 11.4300 0.0000 180)
+					(length 3.81)
+					(name "RFIN" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:MOSFET_P_SOT23_IRLML6401"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "Q"
+				(at 0.0000 6.3500 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "MOSFET_P_SOT23_IRLML6401"
+				(at 0.0000 -6.3500 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type MOSFET_P_SOT23_IRLML6401"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "MOSFET_P_SOT23_IRLML6401_0_1"
+				(rectangle (start -3.8100 3.8100) (end 3.8100 -3.8100)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "MOSFET_P_SOT23_IRLML6401_1_1"
+				(pin passive line
+					(at -7.6200 1.2700 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -7.6200 -1.2700 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:PAD_1MM"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "LO"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "PAD_1MM"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type PAD_1MM"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "PAD_1MM_0_1"
+				(rectangle (start -3.8100 2.5400) (end 3.8100 -2.5400)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "PAD_1MM_1_1"
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:RES_0603"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "RES_0603"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type RES_0603"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "RES_0603_0_1"
+				(rectangle (start -3.8100 2.5400) (end 3.8100 -2.5400)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "RES_0603_1_1"
+				(pin passive line
+					(at -7.6200 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:RF_DPDT_MASWSS0129TR"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.0000 12.7000 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "RF_DPDT_MASWSS0129TR"
+				(at 0.0000 -12.7000 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type RF_DPDT_MASWSS0129TR"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "RF_DPDT_MASWSS0129TR_0_1"
+				(rectangle (start -5.0800 10.1600) (end 5.0800 -10.1600)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "RF_DPDT_MASWSS0129TR_1_1"
+				(pin passive line
+					(at -8.8900 7.6200 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -8.8900 5.0800 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -8.8900 2.5400 0)
+					(length 3.81)
+					(name "V1" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -8.8900 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "9" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -8.8900 -2.5400 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "8" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -8.8900 -5.0800 0)
+					(length 3.81)
+					(name "V2" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -8.8900 -7.6200 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "10" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 8.8900 6.3500 180)
+					(length 3.81)
+					(name "G2" (effects (font (size 1.27 1.27))))
+					(number "11" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 8.8900 3.8100 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "12" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 8.8900 1.2700 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 8.8900 -1.2700 180)
+					(length 3.81)
+					(name "G1" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 8.8900 -3.8100 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 8.8900 -6.3500 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "13" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:RSM-6K98-1PCT-250MW-1206"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "RSM-6K98-1PCT-250MW-1206"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type RSM-6K98-1PCT-250MW-1206"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "RSM-6K98-1PCT-250MW-1206_0_1"
+				(rectangle (start -3.8100 2.5400) (end 3.8100 -2.5400)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "RSM-6K98-1PCT-250MW-1206_1_1"
+				(pin passive line
+					(at -7.6200 0.0000 0)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 7.6200 0.0000 180)
+					(length 3.81)
+					(name "" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:SMA_BOARD_EDGE"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "ANT"
+				(at 0.0000 7.6200 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "SMA_BOARD_EDGE"
+				(at 0.0000 -7.6200 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "Reconstructed from PADS part type SMA_BOARD_EDGE"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "SMA_BOARD_EDGE_0_1"
+				(rectangle (start -6.3500 5.0800) (end 6.3500 -5.0800)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "SMA_BOARD_EDGE_1_1"
+				(pin passive line
+					(at -10.1600 2.5400 0)
+					(length 3.81)
+					(name "RF" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -10.1600 0.0000 0)
+					(length 3.81)
+					(name "GND4" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -10.1600 -2.5400 0)
+					(length 3.81)
+					(name "GND3" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 10.1600 1.2700 180)
+					(length 3.81)
+					(name "GND2" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 10.1600 -1.2700 180)
+					(length 3.81)
+					(name "GND1" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:ZDH3020"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.0000 5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "ZDH3020"
+				(at 0.0000 -5.0800 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "5MHz-3000MHz MMIC gain block (rev-B U304 replacement, SOT-89)"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "ZDH3020_0_1"
+				(rectangle (start -8.8900 5.0800) (end 8.8900 -5.0800)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "ZDH3020_1_1"
+				(pin passive line
+					(at -12.7000 0.0000 0)
+					(length 3.81)
+					(name "RFIN" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 0.0000 -8.8900 90)
+					(length 3.81)
+					(name "GND" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7000 0.0000 180)
+					(length 3.81)
+					(name "RFOUT/VDD" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+		(symbol "PSDR_2.6.1:ZDH5438"
+			(pin_names (offset 0.508))
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "U"
+				(at 0.0000 6.3500 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Value" "ZDH5438"
+				(at 0.0000 -6.3500 0)
+				(effects (font (size 1.27 1.27)))
+			)
+			(property "Footprint" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Datasheet" ""
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(property "Description" "DC-6000MHz DPDT RF switch (rev-B T/R replacement, DFN1.5x1.5-6, EP=GND)"
+				(at 0.0000 0.0000 0)
+				(effects (font (size 1.27 1.27)) (hide yes))
+			)
+			(symbol "ZDH5438_0_1"
+				(rectangle (start -8.8900 6.3500) (end 8.8900 -6.3500)
+					(stroke (width 0.254) (type default))
+					(fill (type background))
+				)
+			)
+			(symbol "ZDH5438_1_1"
+				(pin passive line
+					(at -12.7000 3.8100 0)
+					(length 3.81)
+					(name "ANT1" (effects (font (size 1.27 1.27))))
+					(number "1" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7000 1.2700 0)
+					(length 3.81)
+					(name "V2" (effects (font (size 1.27 1.27))))
+					(number "2" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7000 -1.2700 0)
+					(length 3.81)
+					(name "ANT2" (effects (font (size 1.27 1.27))))
+					(number "3" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7000 -2.5400 180)
+					(length 3.81)
+					(name "RX" (effects (font (size 1.27 1.27))))
+					(number "4" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7000 0.0000 180)
+					(length 3.81)
+					(name "V1" (effects (font (size 1.27 1.27))))
+					(number "5" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at 12.7000 2.5400 180)
+					(length 3.81)
+					(name "TX" (effects (font (size 1.27 1.27))))
+					(number "6" (effects (font (size 1.27 1.27))))
+				)
+				(pin passive line
+					(at -12.7000 -3.8100 0)
+					(length 3.81)
+					(name "EP/GND" (effects (font (size 1.27 1.27))))
+					(number "7" (effects (font (size 1.27 1.27))))
+				)
+			)
+		)
+	)
+	(text "Generated from PADS ASCII. Net names are labels, not drawn wires. Original drawing: PSDR_2.6.1_Schematic_2016-07-31.pdf page 9."
+		(exclude_from_sim no)
+		(at 8.0000 6.0000 0)
+		(effects (font (size 1.4 1.4)) (justify left top))
+		(uuid "287c659d-433d-575c-9a35-b638af89f82a")
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:PAD_1MM")
+		(at 137.1600 354.3300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ecd05bea-a33d-5f90-8810-ee416c016def")
+		(property "Reference" "1/2VCC"
+			(at 137.1600 349.2500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PAD_1MM"
+			(at 137.1600 359.4100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:PAD_1MM"
+			(at 137.1600 354.3300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 137.1600 354.3300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type PAD_1MM"
+			(at 137.1600 354.3300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "5bce4ba7-8155-5e2a-bb63-e1e4de8515ec")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "1/2VCC")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:SMA_BOARD_EDGE")
+		(at 252.7300 44.4500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b50ba68d-60c6-580e-804b-9a96b4317c97")
+		(property "Reference" "ANT/VNA-IN"
+			(at 252.7300 36.8300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SMA_BOARD_EDGE"
+			(at 252.7300 52.0700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:SMA_BOARD_EDGE"
+			(at 252.7300 44.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 252.7300 44.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type SMA_BOARD_EDGE"
+			(at 252.7300 44.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "3c6806c9-c762-520f-8cbe-fd2a0b1cf11f")
+		)
+		(pin "5"
+			(uuid "7762d059-9df2-52fe-9d78-504bacdee6c5")
+		)
+		(pin "4"
+			(uuid "4aa6124b-7d90-5e98-85c6-27e7dc6fa5ca")
+		)
+		(pin "3"
+			(uuid "41d55bd9-32cd-5047-88ec-39e8849c8edf")
+		)
+		(pin "2"
+			(uuid "e3837834-d4c7-57f4-8f4f-5798ad83ac68")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "ANT/VNA-IN")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:PAD_1MM")
+		(at 433.0700 257.8100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1127cc86-f60c-5a0b-899d-383554473097")
+		(property "Reference" "BIAS"
+			(at 433.0700 252.7300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PAD_1MM"
+			(at 433.0700 262.8900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:PAD_1MM"
+			(at 433.0700 257.8100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 433.0700 257.8100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type PAD_1MM"
+			(at 433.0700 257.8100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "e242c460-045f-5982-8ebc-2a5e887861a4")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "BIAS")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 246.3800 88.9000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b76a559c-2ead-5673-8394-fe211cd34756")
+		(property "Reference" "C13"
+			(at 246.3800 83.8200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 246.3800 93.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 246.3800 88.9000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 246.3800 88.9000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 246.3800 88.9000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "a3467915-98ee-52ea-84aa-dd1f50bdec16")
+		)
+		(pin "2"
+			(uuid "d02252a4-c8b5-5f33-9483-edd8ac5b38de")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 246.3800 152.4000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "748dacf2-8ecf-51ea-9ba1-ee4aabd76ca3")
+		(property "Reference" "C20"
+			(at 246.3800 147.3200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 246.3800 157.4800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 246.3800 152.4000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 246.3800 152.4000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 246.3800 152.4000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "06fca422-f147-592d-8536-188749567743")
+		)
+		(pin "2"
+			(uuid "499bd440-c2fb-534a-9e89-b8a87d86be16")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 236.2200 134.6200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a8bf279d-8407-5466-bdf2-51aabd3600d8")
+		(property "Reference" "C21"
+			(at 236.2200 129.5400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 236.2200 139.7000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 236.2200 134.6200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 236.2200 134.6200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 236.2200 134.6200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "aa9e97d5-be40-5bf1-86c9-d42e5e6be9d8")
+		)
+		(pin "2"
+			(uuid "cc02eea3-f5fa-5290-96f3-d7aeab5006ad")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 246.3800 185.4200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f7cd4673-592e-5db1-af64-e23fc6da15ab")
+		(property "Reference" "C26"
+			(at 246.3800 180.3400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 246.3800 190.5000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 246.3800 185.4200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 246.3800 185.4200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 246.3800 185.4200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "1b81a478-70e4-53f0-85a6-dbe56f318cd5")
+		)
+		(pin "2"
+			(uuid "d0b86986-8c3d-5653-8d27-1c43ef7929e7")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C26")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 231.1400 208.2800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "74892c0f-0d14-5b9e-9ae0-cbfedd40cd83")
+		(property "Reference" "C27"
+			(at 231.1400 203.2000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 231.1400 213.3600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 231.1400 208.2800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 231.1400 208.2800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 231.1400 208.2800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "55059676-2111-5ef0-b433-9a34ae091678")
+		)
+		(pin "2"
+			(uuid "a4b926d6-a999-5710-9172-f79048182bf9")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C27")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CSM-X5R-47U-20P-6V3-0805")
+		(at 123.1900 370.8400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c4eb0412-3958-596a-8830-5ec9e7f98c9e")
+		(property "Reference" "C301"
+			(at 123.1900 365.7600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CSM-X5R-47U-20P-6V3-0805"
+			(at 123.1900 375.9200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CSM-X5R-47U-20P-6V3-0805"
+			(at 123.1900 370.8400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 123.1900 370.8400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CSM-X5R-47U-20P-6V3-0805"
+			(at 123.1900 370.8400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "f56d7292-3e22-5cbf-b473-26783daa69e9")
+		)
+		(pin "2"
+			(uuid "42aa41ee-86ca-5c00-8df2-ca1d7912593a")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 140.9700 378.4600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3740f0df-b222-54c4-814d-d9acb3ccf90d")
+		(property "Reference" "C302"
+			(at 140.9700 373.3800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 140.9700 383.5400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 140.9700 378.4600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 140.9700 378.4600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 140.9700 378.4600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "a4fecbee-d231-5f16-9499-de0507806f74")
+		)
+		(pin "2"
+			(uuid "19034831-91fd-5158-9bde-c6b27c40b391")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 236.2200 71.1200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e8285887-4b96-5978-95fc-7f0b25d81a67")
+		(property "Reference" "C303"
+			(at 236.2200 66.0400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 236.2200 76.2000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 236.2200 71.1200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 236.2200 71.1200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 236.2200 71.1200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "bea2a635-83de-51d5-b823-490b076106ce")
+		)
+		(pin "2"
+			(uuid "a5f66094-d8cf-5eea-8034-04ac0dab4085")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 245.1100 121.9200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4d6b5600-c784-53e7-9b91-862393342147")
+		(property "Reference" "C305"
+			(at 245.1100 116.8400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 245.1100 127.0000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 245.1100 121.9200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 245.1100 121.9200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 245.1100 121.9200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "7c531a7a-6963-5472-afcc-0b487e4e8b5e")
+		)
+		(pin "2"
+			(uuid "1c7b7887-da86-5660-83b4-12ff969b6f73")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 261.6200 256.5400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "89770946-7573-5f43-901a-0d053a5671a4")
+		(property "Reference" "C306"
+			(at 261.6200 251.4600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 261.6200 261.6200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 261.6200 256.5400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 261.6200 256.5400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 261.6200 256.5400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "164c97e7-c987-5cfb-8d58-c8886845c793")
+		)
+		(pin "2"
+			(uuid "59f4bcde-c564-59d5-9b05-0ebdcf284613")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 111.7600 146.0500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3816f325-b95e-51b6-bb54-4f959e8ba40f")
+		(property "Reference" "C307"
+			(at 111.7600 140.9700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 111.7600 151.1300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 111.7600 146.0500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 111.7600 146.0500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 111.7600 146.0500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "b5171d48-7b06-586a-8196-4b36d4951455")
+		)
+		(pin "2"
+			(uuid "fec50151-9427-5342-b431-536afea7ecfc")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 57.1500 152.4000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "08ac52af-b00d-5bc4-88c1-49bc033faae6")
+		(property "Reference" "C309"
+			(at 57.1500 147.3200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 57.1500 157.4800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 57.1500 152.4000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 57.1500 152.4000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 57.1500 152.4000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "1fc53914-d3ba-5c52-8747-35b3986e9d77")
+		)
+		(pin "2"
+			(uuid "7530c838-d1ea-5d19-bee8-9bdc8e96bfa7")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 57.1500 139.7000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5bc7532e-e5ff-56d5-be87-9a17a937e725")
+		(property "Reference" "C315"
+			(at 57.1500 134.6200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 57.1500 144.7800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 57.1500 139.7000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 57.1500 139.7000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 57.1500 139.7000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "ae23b7b8-8cce-5d0f-945e-714de49cad56")
+		)
+		(pin "2"
+			(uuid "ffd87116-032c-5188-b481-546cea791d65")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C315")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 62.2300 95.2500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3ec58770-cb39-5e01-b4f8-0925a9e90570")
+		(property "Reference" "C316"
+			(at 62.2300 90.1700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 62.2300 100.3300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 62.2300 95.2500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 62.2300 95.2500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 62.2300 95.2500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "5e0489b8-6207-5abf-96a4-efa3052c9000")
+		)
+		(pin "2"
+			(uuid "8ce281dd-9b58-5d8f-9ffc-662ded973517")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C316")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 62.2300 73.6600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5aa6195d-280a-5094-868f-5cacef49e6c3")
+		(property "Reference" "C317"
+			(at 62.2300 68.5800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 62.2300 78.7400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 62.2300 73.6600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 62.2300 73.6600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 62.2300 73.6600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "14521d95-f5b4-5293-9685-cc273dcb333b")
+		)
+		(pin "2"
+			(uuid "cb8b97c2-7327-5772-9a6f-a1df9b0d16da")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C317")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 57.1500 127.0000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8b58e5e7-63a6-5bfd-ba14-2c284684bf14")
+		(property "Reference" "C318"
+			(at 57.1500 121.9200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 57.1500 132.0800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 57.1500 127.0000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 57.1500 127.0000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 57.1500 127.0000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "d5d53ed5-fa97-5515-aa4a-984432cc013d")
+		)
+		(pin "2"
+			(uuid "95dbe83e-7357-5b4b-9ac8-fe0f39117afa")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C318")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 111.7600 110.4900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2f01645b-3179-51bb-a3d7-a20a0ac1b702")
+		(property "Reference" "C320"
+			(at 111.7600 105.4100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 111.7600 115.5700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 111.7600 110.4900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 111.7600 110.4900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 111.7600 110.4900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "0d369479-612b-53c4-81f8-2524f38fdc26")
+		)
+		(pin "2"
+			(uuid "7db8a3b0-e3e0-55e5-bb5d-9ef6cbd32302")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C320")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 57.1500 114.3000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b90b4631-8e77-5a8d-8781-8344e1791c06")
+		(property "Reference" "C322"
+			(at 57.1500 109.2200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 57.1500 119.3800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 57.1500 114.3000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 57.1500 114.3000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 57.1500 114.3000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "d2216308-66e2-5180-863a-8a8d6e512729")
+		)
+		(pin "2"
+			(uuid "36c96947-98b5-5dd2-a805-7ca6319d80e7")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C322")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 247.6500 328.9300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "55796b71-d9a0-55fe-a493-69ccf476e4f1")
+		(property "Reference" "C35"
+			(at 247.6500 323.8500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 247.6500 334.0100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 247.6500 328.9300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 247.6500 328.9300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 247.6500 328.9300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "0d6e3925-3dde-585e-bce8-7a8e5362a9cc")
+		)
+		(pin "2"
+			(uuid "1efe729c-7687-57de-80a6-52a3fcc4e79f")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C35")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 448.3100 205.7400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "269668e1-27b6-5cbc-bf4e-e64e5028d13b")
+		(property "Reference" "C7"
+			(at 448.3100 200.6600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 448.3100 210.8200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 448.3100 205.7400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 448.3100 205.7400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 448.3100 205.7400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "1d0fef39-4b7e-5bfd-bf2f-0dc7519eac3e")
+		)
+		(pin "2"
+			(uuid "d585e398-97bd-539a-92b7-771c2f302efc")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 453.3900 215.9000 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9ff58f9c-0b1b-5be3-ac1c-2501bb34dfff")
+		(property "Reference" "C8"
+			(at 453.3900 210.8200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 453.3900 220.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 453.3900 215.9000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 453.3900 215.9000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 453.3900 215.9000 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "b23587b3-7857-59d1-a0de-90137546b34f")
+		)
+		(pin "2"
+			(uuid "d844bfb1-828d-5e2c-a9fc-321e699c7415")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:CAP_0603")
+		(at 448.3100 226.0600 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "45674267-3c24-5a4e-9c4b-3c32d4441986")
+		(property "Reference" "C9"
+			(at 448.3100 220.9800 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "CAP_0603"
+			(at 448.3100 231.1400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:CAP_0603"
+			(at 448.3100 226.0600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 448.3100 226.0600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type CAP_0603"
+			(at 448.3100 226.0600 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "75ff17a1-4112-5f84-9175-21c966bc7ff2")
+		)
+		(pin "2"
+			(uuid "2c2d7005-4ecd-5a10-bc91-78dace139f32")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:PAD_1MM")
+		(at 60.9600 321.3100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5a2db3da-23bb-5219-bb74-333f9368a126")
+		(property "Reference" "DUT"
+			(at 60.9600 316.2300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PAD_1MM"
+			(at 60.9600 326.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:PAD_1MM"
+			(at 60.9600 321.3100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 60.9600 321.3100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type PAD_1MM"
+			(at 60.9600 321.3100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "582cec06-5a45-5f84-8c01-63a71b875e62")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "DUT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:IND_SMT_220UH_SRN4018-221M")
+		(at 411.4800 259.0800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "47971dd9-c38a-528a-8d06-08022d3e20fb")
+		(property "Reference" "L11"
+			(at 411.4800 254.0000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "IND_SMT_220UH_SRN4018-221M"
+			(at 411.4800 264.1600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:IND_SMT_220UH_SRN4018-221M"
+			(at 411.4800 259.0800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 411.4800 259.0800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type IND_SMT_220UH_SRN4018-221M"
+			(at 411.4800 259.0800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "79c055df-5699-51f4-85d1-0355663e8e59")
+		)
+		(pin "2"
+			(uuid "6fe5bdaa-12f5-58e6-9871-b7ff0fa72b5c")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "L11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:IND_SMT_220UH_SRN4018-221M")
+		(at 480.0600 259.0800 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "491d9fd6-604e-5864-8a5b-1a69d11fda4a")
+		(property "Reference" "L19"
+			(at 480.0600 254.0000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "22uH"
+			(at 480.0600 264.1600 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:IND_SMT_220UH_SRN4018-221M"
+			(at 480.0600 259.0800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 480.0600 259.0800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type IND_SMT_220UH_SRN4018-221M"
+			(at 480.0600 259.0800 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "271deebc-fcf1-5ccc-8400-a274b6a6a27c")
+		)
+		(pin "2"
+			(uuid "202dac84-450b-54ca-963f-08d0208ba5d8")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "L19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:BALUN_1-2_WBC2-1TL")
+		(at 261.6200 363.2200 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "91eb8301-9133-5d74-ac66-f021718a5d4c")
+		(property "Reference" "L39"
+			(at 261.6200 355.6000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "BALUN_1-2_WBC2-1TL"
+			(at 261.6200 370.8400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:BALUN_1-2_WBC2-1TL"
+			(at 261.6200 363.2200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 261.6200 363.2200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type BALUN_1-2_WBC2-1TL"
+			(at 261.6200 363.2200 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "6"
+			(uuid "7bceda6c-dbf7-55cd-9f6c-d5b9ad99f8ea")
+		)
+		(pin "4"
+			(uuid "d1223495-c755-5f72-9738-b7cd1c7da567")
+		)
+		(pin "1"
+			(uuid "e20f9376-a9aa-529c-aba6-08b07021a035")
+		)
+		(pin "2"
+			(uuid "fa79ddde-0c9d-518e-b1d0-863c0de5640b")
+		)
+		(pin "3"
+			(uuid "b290bafc-0459-5917-8a5d-a202f16347e1")
+		)
+		(pin "5"
+			(uuid "f205b536-8803-513b-b69b-6512738fa9ef")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "L39")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:PAD_1MM")
+		(at 157.4800 105.4100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "da92ad17-ebc7-5036-b957-1caddf9350a5")
+		(property "Reference" "MAG"
+			(at 157.4800 100.3300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PAD_1MM"
+			(at 157.4800 110.4900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:PAD_1MM"
+			(at 157.4800 105.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 157.4800 105.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type PAD_1MM"
+			(at 157.4800 105.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "49f43cac-90ac-5536-80bb-8237df9e37b6")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "MAG")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:PAD_1MM")
+		(at 160.0200 148.5900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8fb3b599-c990-52af-a6bf-655b41ebedc3")
+		(property "Reference" "PHSE"
+			(at 160.0200 143.5100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PAD_1MM"
+			(at 160.0200 153.6700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:PAD_1MM"
+			(at 160.0200 148.5900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 160.0200 148.5900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type PAD_1MM"
+			(at 160.0200 148.5900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "f1077a4c-faf8-5d25-8840-ba1786e27612")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "PHSE")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:MOSFET_P_SOT23_IRLML6401")
+		(at 469.9000 180.3400 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "59d4d45b-ece2-51df-891e-0b9327466c29")
+		(property "Reference" "Q5"
+			(at 469.9000 173.9900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "MOSFET_P_SOT23_IRLML6401"
+			(at 469.9000 186.6900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:MOSFET_P_SOT23_IRLML6401"
+			(at 469.9000 180.3400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 469.9000 180.3400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type MOSFET_P_SOT23_IRLML6401"
+			(at 469.9000 180.3400 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "5c5d76f0-e995-5db4-b57c-34b4fea43f58")
+		)
+		(pin "2"
+			(uuid "d60e3ed1-86bf-5362-b89a-70aa457cc43d")
+		)
+		(pin "3"
+			(uuid "367c0932-81ec-502b-8c8e-6a1f479a739b")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "Q5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 458.4700 171.4500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a14f86d0-d4b4-5b57-bc86-6342c6969481")
+		(property "Reference" "R1"
+			(at 458.4700 166.3700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 458.4700 176.5300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 458.4700 171.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 458.4700 171.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 458.4700 171.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "a519860a-b948-5efa-849a-c7cac2e45ab4")
+		)
+		(pin "2"
+			(uuid "b1946325-4acc-5189-832c-5ea995dd7a95")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 457.2000 194.3100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ad6a22dd-fecf-5c78-b646-0e7c813de149")
+		(property "Reference" "R12"
+			(at 457.2000 189.2300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 457.2000 199.3900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 457.2000 194.3100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 457.2000 194.3100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 457.2000 194.3100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "9cccc9ca-c322-58d7-904d-078719d90414")
+		)
+		(pin "2"
+			(uuid "e8b0a8be-7c6d-51a1-9a0c-b056f6a3a770")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 407.6700 234.9500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "b94fbac4-1a7b-53bc-837c-5b1b116de3e6")
+		(property "Reference" "R14"
+			(at 407.6700 229.8700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 407.6700 240.0300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 407.6700 234.9500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 407.6700 234.9500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 407.6700 234.9500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "faae843b-7174-5c95-b562-2fa050cbabdf")
+		)
+		(pin "2"
+			(uuid "735a2116-601a-574d-a679-7606806b9e6a")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 435.6100 173.9900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "2b4303d0-d58f-56e1-8850-380a114985b0")
+		(property "Reference" "R2"
+			(at 435.6100 168.9100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 435.6100 179.0700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 435.6100 173.9900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 435.6100 173.9900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 435.6100 173.9900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "55b6ed9b-8f3b-586c-a96f-d4942319f4c8")
+		)
+		(pin "2"
+			(uuid "8bfe5343-3e40-5bb3-a77d-77b6a25e8e61")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RSM-6K98-1PCT-250MW-1206")
+		(at 73.6600 250.1900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9012dc34-b397-5968-acef-aa736aca99c5")
+		(property "Reference" "R22"
+			(at 73.6600 245.1100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RSM-6K98-1PCT-250MW-1206"
+			(at 73.6600 255.2700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RSM-6K98-1PCT-250MW-1206"
+			(at 73.6600 250.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 73.6600 250.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RSM-6K98-1PCT-250MW-1206"
+			(at 73.6600 250.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "18677798-ae64-562c-9a20-715f9d5df497")
+		)
+		(pin "2"
+			(uuid "74026545-75ff-50c5-ad31-2099af5fd86f")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RSM-6K98-1PCT-250MW-1206")
+		(at 104.1400 247.6500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "953f5c29-73a5-5675-b770-92da1900b374")
+		(property "Reference" "R23"
+			(at 104.1400 242.5700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RSM-6K98-1PCT-250MW-1206"
+			(at 104.1400 252.7300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RSM-6K98-1PCT-250MW-1206"
+			(at 104.1400 247.6500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 104.1400 247.6500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RSM-6K98-1PCT-250MW-1206"
+			(at 104.1400 247.6500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "41dd621e-b0ed-5f3f-9fee-e24fc22e0b28")
+		)
+		(pin "2"
+			(uuid "65f80100-9a20-52f4-ae66-c97fd45eab71")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RSM-6K98-1PCT-250MW-1206")
+		(at 73.6600 273.0500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e5d6ec3-6027-58bc-a6cb-eaf82a2862fd")
+		(property "Reference" "R25"
+			(at 73.6600 267.9700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RSM-6K98-1PCT-250MW-1206"
+			(at 73.6600 278.1300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RSM-6K98-1PCT-250MW-1206"
+			(at 73.6600 273.0500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 73.6600 273.0500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RSM-6K98-1PCT-250MW-1206"
+			(at 73.6600 273.0500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "33f1c387-9f76-59f3-b68a-ba6e573d4ceb")
+		)
+		(pin "2"
+			(uuid "6a0af5b2-312d-581b-921e-698d007530c5")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R25")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 78.7400 298.4500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "52dd24c6-1705-578d-9285-7526b515f7bb")
+		(property "Reference" "R28"
+			(at 78.7400 293.3700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 78.7400 303.5300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 78.7400 298.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 78.7400 298.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 78.7400 298.4500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "9d0ecfa5-80e1-5ea7-aec7-7302eee92115")
+		)
+		(pin "2"
+			(uuid "88eb0491-3ef4-5c7b-9f99-389e1419fe92")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R28")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 78.7400 311.1500 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "fa61a931-1abd-59bb-857a-1f7c43f97bc6")
+		(property "Reference" "R29"
+			(at 78.7400 306.0700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 78.7400 316.2300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 78.7400 311.1500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 78.7400 311.1500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 78.7400 311.1500 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "b3ecdafd-b34c-534e-8ff7-cc9f79358424")
+		)
+		(pin "2"
+			(uuid "29c6be37-0125-5d39-aa6c-2e1d4ed0509e")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R29")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 109.2200 359.4100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9ea5e0be-a420-583f-ae1e-3c38866fd46c")
+		(property "Reference" "R299"
+			(at 109.2200 354.3300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 109.2200 364.4900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 109.2200 359.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 109.2200 359.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 109.2200 359.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "04f610e8-029a-5e3d-b556-27fad8a24031")
+		)
+		(pin "2"
+			(uuid "6c12ba89-674f-532d-af87-c2c2a31fb958")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R299")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 105.4100 379.7300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1ef48d0-acd0-53d8-a282-4d5dd5487a0a")
+		(property "Reference" "R300"
+			(at 105.4100 374.6500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 105.4100 384.8100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 105.4100 379.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 105.4100 379.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 105.4100 379.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "a425f121-d9b8-5463-b41d-24c7f91ea374")
+		)
+		(pin "2"
+			(uuid "073f102b-5642-5d6b-a376-e54be2a01c07")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R300")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 43.1800 161.2900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "00d23ff7-26d4-541b-9f7c-3ca90d62de2e")
+		(property "Reference" "R308"
+			(at 43.1800 156.2100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 43.1800 166.3700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 43.1800 161.2900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 43.1800 161.2900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 43.1800 161.2900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "7ebcbaf9-d860-5fc4-a6e6-a88e594e3eaf")
+		)
+		(pin "2"
+			(uuid "99ea1148-ad69-57c9-916b-f941b95b15fd")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 156.2100 135.8900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b246678e-4432-5850-b3e7-b9eaa77d52c3")
+		(property "Reference" "R310"
+			(at 156.2100 130.8100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 156.2100 140.9700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 156.2100 135.8900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 156.2100 135.8900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 156.2100 135.8900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "c31a11e2-776c-5462-bf79-45f7caa450cc")
+		)
+		(pin "2"
+			(uuid "ca5bfdab-a16b-552e-93b9-ad8f65a7aa3e")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 138.4300 143.5100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "000d0f5b-be08-556d-a7c1-84cc4140d14e")
+		(property "Reference" "R311"
+			(at 138.4300 138.4300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 138.4300 148.5900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 138.4300 143.5100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 138.4300 143.5100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 138.4300 143.5100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "504b6de9-426b-5e68-9f7d-8b03f2b6b09a")
+		)
+		(pin "2"
+			(uuid "04e83e70-d6a4-59a8-8992-60d57e863f16")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R311")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 158.7500 123.1900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "62626904-fcce-54c2-a241-78fd67b050d0")
+		(property "Reference" "R312"
+			(at 158.7500 118.1100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 158.7500 128.2700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 158.7500 123.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 158.7500 123.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 158.7500 123.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "76ec0cc5-c539-5d36-858a-51e4d8d17919")
+		)
+		(pin "2"
+			(uuid "1833c548-d5f4-5d9c-add3-16f4ef1c94a7")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 138.4300 125.7300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cc0c1c53-fca2-52c3-b7a2-5fb75e3f0546")
+		(property "Reference" "R313"
+			(at 138.4300 120.6500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 138.4300 130.8100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 138.4300 125.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 138.4300 125.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 138.4300 125.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "0eb4b652-c53b-5d1b-8ddc-f118065f556d")
+		)
+		(pin "2"
+			(uuid "2497a08a-f837-527a-8457-e9e039c225cc")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R313")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 73.6600 87.6300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5dbb0d57-220a-5b27-8aa6-1fb65059e7a2")
+		(property "Reference" "R319"
+			(at 73.6600 82.5500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 73.6600 92.7100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 73.6600 87.6300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 73.6600 87.6300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 73.6600 87.6300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "2bd3cc7b-4f6d-5b3a-8563-3205d2dd820e")
+		)
+		(pin "2"
+			(uuid "28481e9c-b2c1-54fe-84c0-de5603a095a1")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R319")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 38.1000 123.1900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a6ccecf6-f3e6-54b3-988f-41ee73102554")
+		(property "Reference" "R321"
+			(at 38.1000 118.1100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 38.1000 128.2700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 38.1000 123.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 38.1000 123.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 38.1000 123.1900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "a42fee0f-1919-5892-8681-69550c4daab9")
+		)
+		(pin "2"
+			(uuid "d575810d-d486-5090-83d0-63e12b349565")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R321")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:RES_0603")
+		(at 425.4500 242.5700 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp yes)
+		(uuid "63310d6a-c06c-52ee-bb7b-aceed44a0afc")
+		(property "Reference" "R6"
+			(at 425.4500 237.4900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "RES_0603"
+			(at 425.4500 247.6500 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:RES_0603"
+			(at 425.4500 242.5700 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 425.4500 242.5700 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type RES_0603"
+			(at 425.4500 242.5700 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "5c37c381-e1d8-524c-b9b2-1f85eccddbe1")
+		)
+		(pin "2"
+			(uuid "7c895a1d-6c22-5e8f-83dc-cbcf308d1b71")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "R6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:PAD_1MM")
+		(at 60.9600 288.2900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ea4b920c-9296-5366-9af2-9a7ce188160b")
+		(property "Reference" "REF"
+			(at 60.9600 283.2100 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "PAD_1MM"
+			(at 60.9600 293.3700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:PAD_1MM"
+			(at 60.9600 288.2900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 60.9600 288.2900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type PAD_1MM"
+			(at 60.9600 288.2900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "5e44e488-fe87-5693-82da-e72832bd80a3")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "REF")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "PSDR_2.6.1:ZDH5438")
+		(at 248.9200 105.4100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "47b2f2fd-51dd-5feb-aef4-3597607fa226")
+		(property "Reference" "U16"
+			(at 248.9200 96.5200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ZDH5438"
+			(at 248.9200 114.3000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:DFN1.5x1.5-6"
+			(at 248.9200 105.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "datasheets/ZDH5438_v1.2.0.pdf"
+			(at 248.9200 105.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "DC-6000MHz DPDT RF switch ZDH5438 (rev-B replacement; EP pin7 = GND)"
+			(at 248.9200 105.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "9cef350b-c985-5fd9-8511-da3af5c082fb")
+		)
+		(pin "2"
+			(uuid "5c3bca30-7226-5266-a6d8-fe27bf72822d")
+		)
+		(pin "3"
+			(uuid "e1c22aeb-df9b-5ca9-b499-d9d031c9fa84")
+		)
+		(pin "4"
+			(uuid "dd0a14da-c8f5-5188-aa54-8897e90fdd98")
+		)
+		(pin "5"
+			(uuid "dda7443d-7eaf-5aed-8cb4-2a78baf8d975")
+		)
+		(pin "6"
+			(uuid "aea80633-c9f9-536e-b3d4-f0fc6736023a")
+		)
+		(pin "7"
+			(uuid "9dc64c2e-d6dd-51ec-aacd-fc93ea10904a")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "U16")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "PSDR_2.6.1:ZDH5438")
+		(at 248.9200 168.9100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "be3d88cf-23f5-5a96-9770-36c9ee58b024")
+		(property "Reference" "U24"
+			(at 248.9200 160.0200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ZDH5438"
+			(at 248.9200 177.8000 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:DFN1.5x1.5-6"
+			(at 248.9200 168.9100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "datasheets/ZDH5438_v1.2.0.pdf"
+			(at 248.9200 168.9100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "DC-6000MHz DPDT RF switch ZDH5438 (rev-B replacement; EP pin7 = GND)"
+			(at 248.9200 168.9100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "ae803943-9543-5042-8172-95134e7d8306")
+		)
+		(pin "2"
+			(uuid "4519cdf5-87ad-596d-a6d7-cfcb32bc3003")
+		)
+		(pin "3"
+			(uuid "4b42c769-e831-5ad8-902a-720b63028e0e")
+		)
+		(pin "4"
+			(uuid "34e5f8c8-d581-5f21-b7ec-00b26e42adb7")
+		)
+		(pin "5"
+			(uuid "7af57dd0-2a99-586c-82ec-e2efd225f040")
+		)
+		(pin "6"
+			(uuid "014a6536-a040-5556-bc06-5813b8a663e2")
+		)
+		(pin "7"
+			(uuid "4c7c6f10-cc80-5872-93e6-c928f033a23d")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "U24")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "PSDR_2.6.1:ZDH5438")
+		(at 243.8400 290.8300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a532b41c-e3bc-5b59-81a5-86c6d13e6a7b")
+		(property "Reference" "U30"
+			(at 243.8400 281.9400 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ZDH5438"
+			(at 243.8400 299.7200 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:DFN1.5x1.5-6"
+			(at 243.8400 290.8300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "datasheets/ZDH5438_v1.2.0.pdf"
+			(at 243.8400 290.8300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "DC-6000MHz DPDT RF switch ZDH5438 (rev-B replacement; EP pin7 = GND)"
+			(at 243.8400 290.8300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "576de84a-f92d-5486-832b-9184279d89cb")
+		)
+		(pin "2"
+			(uuid "f99be5a6-f5c7-5799-b23d-df6d7880d64a")
+		)
+		(pin "3"
+			(uuid "9570f4f5-a6fb-5128-b6ce-f2f16dd1947d")
+		)
+		(pin "4"
+			(uuid "06933d8a-0635-5aac-8764-cb3f0ee92244")
+		)
+		(pin "5"
+			(uuid "45ca9c0e-0560-5aec-987c-687de3e19442")
+		)
+		(pin "6"
+			(uuid "6f96247f-f01b-5531-b774-86bf9243f54c")
+		)
+		(pin "7"
+			(uuid "b816657e-cf01-5f47-af26-9098a3e49f0c")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "U30")
+					(unit 1)
+				)
+			)
+		)
+	)
+		(symbol
+		(lib_id "PSDR_2.6.1:ZDH3020")
+		(at 472.4400 237.4900 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5da41bf9-5880-551c-9dd0-a832a09b2968")
+		(property "Reference" "U304"
+			(at 472.4400 227.3300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "ZDH3020"
+			(at 472.4400 229.8700 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:SOT-89"
+			(at 472.4400 237.4900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" "datasheets/ZDH3020_v1.2.3.pdf"
+			(at 472.4400 237.4900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "ZDH3020 5MHz-3000MHz gain block (rev-B U304 replacement, SOT-89)"
+			(at 472.4400 237.4900 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "4b69ee7f-d2ac-53bc-bc02-5a41048131eb")
+		)
+		(pin "2"
+			(uuid "34416e87-1b58-53b4-b2a7-82457587541b")
+		)
+		(pin "3"
+			(uuid "98a2dd8f-f7f0-5b3d-b9a4-ef813ff3f6ef")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "U304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:AD8302")
+		(at 96.5200 125.7300 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bb3c8bb7-ef34-50c5-b679-c7906e1a1f6b")
+		(property "Reference" "U314"
+			(at 96.5200 113.0300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "AD8302"
+			(at 96.5200 138.4300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:AD8302"
+			(at 96.5200 125.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 96.5200 125.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type AD8302"
+			(at 96.5200 125.7300 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "6cb69c2d-b170-5461-8b51-8442299e3de2")
+		)
+		(pin "2"
+			(uuid "c8aa4d27-616f-59db-ae46-76551dee3f42")
+		)
+		(pin "3"
+			(uuid "d9837044-842e-5b94-84fe-4491c0cae95b")
+		)
+		(pin "4"
+			(uuid "9d30e94a-c365-56b2-88dd-163b60d5cb78")
+		)
+		(pin "5"
+			(uuid "e3a1e582-1970-55c3-9851-aa490ddcb03f")
+		)
+		(pin "6"
+			(uuid "68636aaf-5b2b-54fc-a18e-695b44f93616")
+		)
+		(pin "7"
+			(uuid "78d9fe87-a059-590e-bf77-b168ca94814b")
+		)
+		(pin "14"
+			(uuid "5c81f880-ff47-5182-a69c-5bed08c731c3")
+		)
+		(pin "13"
+			(uuid "2946344d-6503-5aeb-aa75-447fce15d898")
+		)
+		(pin "12"
+			(uuid "57bc2cd7-c6bf-59ee-b6e9-2fb98bd04dc9")
+		)
+		(pin "11"
+			(uuid "0237c5f4-6a99-5e3a-af93-4af28f1612ac")
+		)
+		(pin "10"
+			(uuid "5be72959-3e75-512c-aa43-96d17923509f")
+		)
+		(pin "9"
+			(uuid "7dc03ad3-c2c4-5891-8892-6e7f20884599")
+		)
+		(pin "8"
+			(uuid "09276ee9-6268-5bab-9956-8806f36e6b68")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "U314")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PSDR_2.6.1:SMA_BOARD_EDGE")
+		(at 278.1300 232.4100 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "93942410-6011-555a-bc42-c71e75e1dba4")
+		(property "Reference" "VNA-OUT"
+			(at 278.1300 224.7900 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Value" "SMA_BOARD_EDGE"
+			(at 278.1300 240.0300 0)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Footprint" "PSDR_PADS:SMA_BOARD_EDGE"
+			(at 278.1300 232.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Datasheet" ""
+			(at 278.1300 232.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(property "Description" "Reconstructed from PADS part type SMA_BOARD_EDGE"
+			(at 278.1300 232.4100 0)
+			(hide yes)
+			(effects (font (size 1.27 1.27)))
+		)
+		(pin "1"
+			(uuid "ab984219-59ed-5dc4-8b54-2716863c33a6")
+		)
+		(pin "5"
+			(uuid "1560248b-8b83-5668-b012-415f8df52e18")
+		)
+		(pin "4"
+			(uuid "6707d661-1a67-5948-95c0-cf152dff2a25")
+		)
+		(pin "3"
+			(uuid "c94c0715-530d-5dd5-ac73-9ee701eefc07")
+		)
+		(pin "2"
+			(uuid "35016395-b441-58cf-a906-cb906f54a28d")
+		)
+		(instances
+			(project "PSDR_2.6.1"
+				(path "/137b8d2d-efce-5ab6-89b2-aebefbfa805e/f80dc095-6269-521f-9418-d2516e9f1a06"
+					(reference "VNA-OUT")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 269.2400 365.7600)
+		(uuid "909ca9da-16c3-5e3a-a706-223d942f1134")
+	)
+	(no_connect
+		(at 107.9500 125.7300)
+		(uuid "b74253a4-30ce-571b-8825-c68b9b2cb257")
+	)
+	(no_connect
+		(at 256.5400 288.2900)
+		(uuid "0529d7a4-6a93-52cd-a626-9e551c4cfe73")
+	)
+	(text "端口映射待 M1–M3 实测确认"
+		(exclude_from_sim no)
+		(at 305.0000 18.0000 0)
+		(effects (font (size 3.6 3.6)) (justify left top))
+		(uuid "dedf579c-215e-5589-a038-5b4451c29426")
+	)
+	(text "rev-B 出图预览：U304→ZDH3020（R6/L11/R14 DNP，L19=22uH）；U16/U24/U30→ZDH5438（EP=GND）"
+		(exclude_from_sim no)
+		(at 305.0000 24.5000 0)
+		(effects (font (size 1.6 1.6)) (justify left top))
+		(uuid "00feb672-5db3-54d3-b8e0-52381f80e66e")
+	)
+	(text "假设映射（原脚→新脚）：10→ANT1(pin1)、12→ANT2(pin3)、4→RX(pin4)、6→TX(pin6，U30 留空 NC）"
+		(exclude_from_sim no)
+		(at 305.0000 28.5000 0)
+		(effects (font (size 1.6 1.6)) (justify left top))
+		(uuid "91233677-4a66-55bc-a1b4-63013cd8cde6")
+	)
+	(text "控制映射：*_SWITCH_A→V1(pin5)、*_SWITCH_B→V2(pin2)；EP(pin7) 接 GND。真值表极性不变（V1=VC1、V2=VC2）"
+		(exclude_from_sim no)
+		(at 305.0000 32.5000 0)
+		(effects (font (size 1.6 1.6)) (justify left top))
+		(uuid "2894daa3-75d6-55c8-875f-ce8aa97cc8f0")
+	)
+	(wire
+		(pts
+			(xy 144.7800 354.3300)
+			(xy 147.3200 354.3300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "74c0ff2a-ffa3-5439-987c-e4ae55272ac9")
+	)
+	(wire
+		(pts
+			(xy 242.5700 41.9100)
+			(xy 240.0300 41.9100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "febd0633-1e0e-5ee9-b0a8-b36acdf2ecc4")
+	)
+	(wire
+		(pts
+			(xy 262.8900 45.7200)
+			(xy 265.4300 45.7200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a72c17a4-1be2-5abe-9eeb-9e351241142e")
+	)
+	(wire
+		(pts
+			(xy 262.8900 43.1800)
+			(xy 265.4300 43.1800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "049c978e-72ce-519b-bc82-eeb0a5c73c16")
+	)
+	(wire
+		(pts
+			(xy 242.5700 46.9900)
+			(xy 240.0300 46.9900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a0ef6bf4-bdbc-5b3f-b20c-f21e082a5a3d")
+	)
+	(wire
+		(pts
+			(xy 242.5700 44.4500)
+			(xy 240.0300 44.4500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "afab4f45-40c0-5319-8497-c9b2d6428322")
+	)
+	(wire
+		(pts
+			(xy 440.6900 257.8100)
+			(xy 443.2300 257.8100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8713c1aa-98ae-565e-823a-8034a201972b")
+	)
+	(wire
+		(pts
+			(xy 238.7600 88.9000)
+			(xy 236.2200 88.9000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a1a495e2-c85f-5e97-8cb9-1fbc53732f63")
+	)
+	(wire
+		(pts
+			(xy 254.0000 88.9000)
+			(xy 256.5400 88.9000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "eceb4a53-7689-5b9d-9a9d-9584411e4857")
+	)
+	(wire
+		(pts
+			(xy 238.7600 152.4000)
+			(xy 236.2200 152.4000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "b2a14089-bbbe-5114-a07c-cbc05c8d279d")
+	)
+	(wire
+		(pts
+			(xy 254.0000 152.4000)
+			(xy 256.5400 152.4000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e92a0622-f25b-52ed-9654-acdef448ba73")
+	)
+	(wire
+		(pts
+			(xy 228.6000 134.6200)
+			(xy 226.0600 134.6200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "db9243b3-0ac1-54b3-805b-83abb436fda2")
+	)
+	(wire
+		(pts
+			(xy 243.8400 134.6200)
+			(xy 246.3800 134.6200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ad6df5fe-3a48-59c5-ade3-599853b68c4a")
+	)
+	(wire
+		(pts
+			(xy 238.7600 185.4200)
+			(xy 236.2200 185.4200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "74dd81ea-2e46-5ab9-bb87-1d1c74de9a63")
+	)
+	(wire
+		(pts
+			(xy 254.0000 185.4200)
+			(xy 256.5400 185.4200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "10daad2b-0d82-5bb6-a5eb-51aef509539c")
+	)
+	(wire
+		(pts
+			(xy 223.5200 208.2800)
+			(xy 220.9800 208.2800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5053acbe-23fa-5c34-b3d4-22067976659d")
+	)
+	(wire
+		(pts
+			(xy 238.7600 208.2800)
+			(xy 241.3000 208.2800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "77bf6620-9929-5bec-8b6e-cd609c5e6e89")
+	)
+	(wire
+		(pts
+			(xy 115.5700 370.8400)
+			(xy 113.0300 370.8400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "0e8cc5b2-0ac8-57ed-bea2-b0f8fa6189f8")
+	)
+	(wire
+		(pts
+			(xy 130.8100 370.8400)
+			(xy 133.3500 370.8400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c4adafb3-8778-5ce5-9f6f-8732c5d49bed")
+	)
+	(wire
+		(pts
+			(xy 133.3500 378.4600)
+			(xy 130.8100 378.4600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "31900c5d-2852-519e-895a-beae18b735b4")
+	)
+	(wire
+		(pts
+			(xy 148.5900 378.4600)
+			(xy 151.1300 378.4600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "bfa75c5e-f59b-5765-a1af-91e527ccfe79")
+	)
+	(wire
+		(pts
+			(xy 228.6000 71.1200)
+			(xy 226.0600 71.1200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3a44a843-d82d-5b77-8a4e-b5164b824e57")
+	)
+	(wire
+		(pts
+			(xy 243.8400 71.1200)
+			(xy 246.3800 71.1200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "11037280-aa3f-541a-a2d1-660c363a76e6")
+	)
+	(wire
+		(pts
+			(xy 237.4900 121.9200)
+			(xy 234.9500 121.9200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1d4e8181-221a-5e0f-8f41-2a12ab35b107")
+	)
+	(wire
+		(pts
+			(xy 252.7300 121.9200)
+			(xy 255.2700 121.9200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "16e2b4f3-ba3c-5ac8-8740-fc9ab28f13c2")
+	)
+	(wire
+		(pts
+			(xy 254.0000 256.5400)
+			(xy 251.4600 256.5400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "05a598ce-a58c-5ad1-a818-c04b56125664")
+	)
+	(wire
+		(pts
+			(xy 269.2400 256.5400)
+			(xy 271.7800 256.5400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "85c1dfc7-593c-5405-91cc-ad97ac6e0984")
+	)
+	(wire
+		(pts
+			(xy 104.1400 146.0500)
+			(xy 101.6000 146.0500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "95b507b3-bc96-5c9b-9b67-afa6f06fcde9")
+	)
+	(wire
+		(pts
+			(xy 119.3800 146.0500)
+			(xy 121.9200 146.0500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ab384ae2-ea9a-55fb-ac30-59f6341a1d61")
+	)
+	(wire
+		(pts
+			(xy 49.5300 152.4000)
+			(xy 46.9900 152.4000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1fe43f76-25fd-53f7-906b-1f39a16a1cb8")
+	)
+	(wire
+		(pts
+			(xy 64.7700 152.4000)
+			(xy 67.3100 152.4000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "352f8283-3098-54c9-8bbc-5ecb5d263145")
+	)
+	(wire
+		(pts
+			(xy 49.5300 139.7000)
+			(xy 46.9900 139.7000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d9c5064b-d643-5486-b0a9-c3a77da97ed3")
+	)
+	(wire
+		(pts
+			(xy 64.7700 139.7000)
+			(xy 67.3100 139.7000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4a7f548d-b448-505d-a5d3-ae1dd96c8b8c")
+	)
+	(wire
+		(pts
+			(xy 54.6100 95.2500)
+			(xy 52.0700 95.2500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "31e66c2f-0829-5634-947c-72928c6c10e5")
+	)
+	(wire
+		(pts
+			(xy 69.8500 95.2500)
+			(xy 72.3900 95.2500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e7b06e84-3bf4-5dbd-b03a-7355093c8af9")
+	)
+	(wire
+		(pts
+			(xy 54.6100 73.6600)
+			(xy 52.0700 73.6600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "491b85ec-54f9-5141-8caa-bd9a7b890aaf")
+	)
+	(wire
+		(pts
+			(xy 69.8500 73.6600)
+			(xy 72.3900 73.6600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "7b4fb72a-db53-54da-a713-7cf324a71e4c")
+	)
+	(wire
+		(pts
+			(xy 49.5300 127.0000)
+			(xy 46.9900 127.0000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "157365f4-1962-5ee6-8622-4592e6b565b0")
+	)
+	(wire
+		(pts
+			(xy 64.7700 127.0000)
+			(xy 67.3100 127.0000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4f91a9a0-700f-53ed-8f4d-dc6c5992d4a4")
+	)
+	(wire
+		(pts
+			(xy 104.1400 110.4900)
+			(xy 101.6000 110.4900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "0be522f6-9b40-5927-b6d7-4fe794f1983e")
+	)
+	(wire
+		(pts
+			(xy 119.3800 110.4900)
+			(xy 121.9200 110.4900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3f3868f0-c055-562b-b13c-60438ce1f7cd")
+	)
+	(wire
+		(pts
+			(xy 49.5300 114.3000)
+			(xy 46.9900 114.3000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e034b4ff-df2f-5b51-a366-c06d348ef08b")
+	)
+	(wire
+		(pts
+			(xy 64.7700 114.3000)
+			(xy 67.3100 114.3000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1e5735e5-a436-58dd-a342-2df7d7b2d09a")
+	)
+	(wire
+		(pts
+			(xy 240.0300 328.9300)
+			(xy 237.4900 328.9300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c6989ceb-7e2a-5091-9999-7a8f441051da")
+	)
+	(wire
+		(pts
+			(xy 255.2700 328.9300)
+			(xy 257.8100 328.9300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8c2c50f1-3037-52a0-a9bc-a9a1abaca2e7")
+	)
+	(wire
+		(pts
+			(xy 440.6900 205.7400)
+			(xy 438.1500 205.7400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "253d1247-70f8-5299-8675-1b6d95ddff67")
+	)
+	(wire
+		(pts
+			(xy 455.9300 205.7400)
+			(xy 458.4700 205.7400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9ad772df-05bc-5466-8e38-b9845c7b8260")
+	)
+	(wire
+		(pts
+			(xy 445.7700 215.9000)
+			(xy 443.2300 215.9000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ef62d66b-f374-50f6-970c-8d6c8c96c3d3")
+	)
+	(wire
+		(pts
+			(xy 461.0100 215.9000)
+			(xy 463.5500 215.9000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "2df52b02-fc95-506f-b3ea-aa4ddeb9e0fa")
+	)
+	(wire
+		(pts
+			(xy 440.6900 226.0600)
+			(xy 438.1500 226.0600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ba74eb77-456c-5441-aed6-2bf6860b97de")
+	)
+	(wire
+		(pts
+			(xy 455.9300 226.0600)
+			(xy 458.4700 226.0600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4cf3ffe9-5d03-5550-be0c-4c3da032e293")
+	)
+	(wire
+		(pts
+			(xy 68.5800 321.3100)
+			(xy 71.1200 321.3100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ffafc66c-8d78-55e0-8e92-bd57811707c6")
+	)
+	(wire
+		(pts
+			(xy 403.8600 259.0800)
+			(xy 401.3200 259.0800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "dc9fb8bd-b51e-577a-bb89-8e2f6169caf9")
+	)
+	(wire
+		(pts
+			(xy 419.1000 259.0800)
+			(xy 421.6400 259.0800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "744173b0-59c6-5c33-8572-5a751d44b288")
+	)
+	(wire
+		(pts
+			(xy 472.4400 259.0800)
+			(xy 469.9000 259.0800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e63fa480-8b6e-5e20-868b-7a3034e9bd0b")
+	)
+	(wire
+		(pts
+			(xy 487.6800 259.0800)
+			(xy 490.2200 259.0800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "f2c0e979-62b8-5bc4-af80-f7454c7071f9")
+	)
+	(wire
+		(pts
+			(xy 254.0000 365.7600)
+			(xy 251.4600 365.7600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "84961ddd-a966-53d6-b07e-ee254a55d7a2")
+	)
+	(wire
+		(pts
+			(xy 269.2400 360.6800)
+			(xy 271.7800 360.6800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5d6667d9-81a7-563d-aedd-9f7643062b75")
+	)
+	(wire
+		(pts
+			(xy 269.2400 363.2200)
+			(xy 271.7800 363.2200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9a0deaf4-1680-5c02-8f22-d3006d89626c")
+	)
+	(wire
+		(pts
+			(xy 254.0000 363.2200)
+			(xy 251.4600 363.2200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "45a6822e-15ea-5e3d-8517-de37467151be")
+	)
+	(wire
+		(pts
+			(xy 254.0000 360.6800)
+			(xy 251.4600 360.6800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c1455f30-3582-56a9-b12a-8ce48c5e171e")
+	)
+	(wire
+		(pts
+			(xy 165.1000 105.4100)
+			(xy 167.6400 105.4100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "f9da7657-af93-5593-8858-e3bf73470f91")
+	)
+	(wire
+		(pts
+			(xy 167.6400 148.5900)
+			(xy 170.1800 148.5900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d275fc49-9119-5187-ab85-9ac387d98d97")
+	)
+	(wire
+		(pts
+			(xy 462.2800 179.0700)
+			(xy 459.7400 179.0700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "19ca4028-c62d-5290-8c2a-e23fb4d72847")
+	)
+	(wire
+		(pts
+			(xy 462.2800 181.6100)
+			(xy 459.7400 181.6100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "860438ff-ffda-5e31-9a35-c036d556e620")
+	)
+	(wire
+		(pts
+			(xy 477.5200 180.3400)
+			(xy 480.0600 180.3400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e64a48f9-4c13-51de-8e74-bf28b13253bc")
+	)
+	(wire
+		(pts
+			(xy 450.8500 171.4500)
+			(xy 448.3100 171.4500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9e49a500-a478-5583-9bf1-e9c99c9349df")
+	)
+	(wire
+		(pts
+			(xy 466.0900 171.4500)
+			(xy 468.6300 171.4500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "7f039b0b-437c-5a79-aaa7-263e82cc7759")
+	)
+	(wire
+		(pts
+			(xy 449.5800 194.3100)
+			(xy 447.0400 194.3100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "cd5cf5bf-3005-5612-af58-1688724a709a")
+	)
+	(wire
+		(pts
+			(xy 464.8200 194.3100)
+			(xy 467.3600 194.3100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "912207e5-a9d2-548c-8d27-27ae0a53787e")
+	)
+	(wire
+		(pts
+			(xy 400.0500 234.9500)
+			(xy 397.5100 234.9500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5c51fc59-74d1-54cc-bdc5-c51218d36d72")
+	)
+	(wire
+		(pts
+			(xy 415.2900 234.9500)
+			(xy 417.8300 234.9500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d203765c-32c7-5892-abb2-da3091679482")
+	)
+	(wire
+		(pts
+			(xy 427.9900 173.9900)
+			(xy 425.4500 173.9900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "08f40ba0-355b-5082-8f41-9a0c4c02e075")
+	)
+	(wire
+		(pts
+			(xy 443.2300 173.9900)
+			(xy 445.7700 173.9900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "51e69119-28d0-56a4-97e7-aff210c74373")
+	)
+	(wire
+		(pts
+			(xy 66.0400 250.1900)
+			(xy 63.5000 250.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "85a572e0-43fc-571b-8360-96a4cdc27a8c")
+	)
+	(wire
+		(pts
+			(xy 81.2800 250.1900)
+			(xy 83.8200 250.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "55e41a9f-1322-5139-9c8b-513909499a37")
+	)
+	(wire
+		(pts
+			(xy 96.5200 247.6500)
+			(xy 93.9800 247.6500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ac1ff6b2-0bd9-535d-8249-395b440353e9")
+	)
+	(wire
+		(pts
+			(xy 111.7600 247.6500)
+			(xy 114.3000 247.6500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1e804bcc-d7f9-538c-ada7-2c77f6806f9b")
+	)
+	(wire
+		(pts
+			(xy 66.0400 273.0500)
+			(xy 63.5000 273.0500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "37f8b0bb-5430-5704-b227-cd6e299153ad")
+	)
+	(wire
+		(pts
+			(xy 81.2800 273.0500)
+			(xy 83.8200 273.0500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8470c066-b1eb-59ae-a88e-cb448254f9d7")
+	)
+	(wire
+		(pts
+			(xy 71.1200 298.4500)
+			(xy 68.5800 298.4500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "be971cb1-d19e-5a8a-98cc-278f779373ae")
+	)
+	(wire
+		(pts
+			(xy 86.3600 298.4500)
+			(xy 88.9000 298.4500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "78d3c821-cb1d-5df7-ab29-8aad7e38e9e5")
+	)
+	(wire
+		(pts
+			(xy 71.1200 311.1500)
+			(xy 68.5800 311.1500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "de368af4-6428-5be1-9325-e80ea1b0b120")
+	)
+	(wire
+		(pts
+			(xy 86.3600 311.1500)
+			(xy 88.9000 311.1500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5780298e-0224-5bab-ab93-40b13a7cc895")
+	)
+	(wire
+		(pts
+			(xy 101.6000 359.4100)
+			(xy 99.0600 359.4100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "ce421d13-59e2-55ca-86ae-4cb7481226a3")
+	)
+	(wire
+		(pts
+			(xy 116.8400 359.4100)
+			(xy 119.3800 359.4100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "805507ea-e5ad-51cb-8903-6887a58215da")
+	)
+	(wire
+		(pts
+			(xy 97.7900 379.7300)
+			(xy 95.2500 379.7300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "6176f9c9-0237-537b-9b0f-33bd0201afaf")
+	)
+	(wire
+		(pts
+			(xy 113.0300 379.7300)
+			(xy 115.5700 379.7300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "692fc1b9-19d1-5fe2-8257-661def48f8e1")
+	)
+	(wire
+		(pts
+			(xy 35.5600 161.2900)
+			(xy 33.0200 161.2900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "de61228d-3f05-5961-aeb5-09f53ede5a4b")
+	)
+	(wire
+		(pts
+			(xy 50.8000 161.2900)
+			(xy 53.3400 161.2900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "2bcd4e16-17a7-516a-88a2-032143b1cfe2")
+	)
+	(wire
+		(pts
+			(xy 148.5900 135.8900)
+			(xy 146.0500 135.8900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "38e2f3df-8b8c-582d-af34-2b5362d223c8")
+	)
+	(wire
+		(pts
+			(xy 163.8300 135.8900)
+			(xy 166.3700 135.8900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "eba7826b-ad0e-5f15-bd26-7087c5a00b9c")
+	)
+	(wire
+		(pts
+			(xy 130.8100 143.5100)
+			(xy 128.2700 143.5100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "68b022e1-6c34-5c50-a39b-a06e284e1a63")
+	)
+	(wire
+		(pts
+			(xy 146.0500 143.5100)
+			(xy 148.5900 143.5100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "472bbf21-198a-59c6-adab-d0bcf1bf4ca6")
+	)
+	(wire
+		(pts
+			(xy 151.1300 123.1900)
+			(xy 148.5900 123.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "88e3a984-ef13-58da-9f0f-196589201073")
+	)
+	(wire
+		(pts
+			(xy 166.3700 123.1900)
+			(xy 168.9100 123.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4289af06-4b0e-552a-b91b-173da37ee42f")
+	)
+	(wire
+		(pts
+			(xy 130.8100 125.7300)
+			(xy 128.2700 125.7300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d7c5348c-5838-58ac-9ff5-ac97e3773ba6")
+	)
+	(wire
+		(pts
+			(xy 146.0500 125.7300)
+			(xy 148.5900 125.7300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "14cc7386-8023-57f8-ba29-7ce44d30b2da")
+	)
+	(wire
+		(pts
+			(xy 66.0400 87.6300)
+			(xy 63.5000 87.6300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e8803975-0545-53f3-9f0d-12415505cd82")
+	)
+	(wire
+		(pts
+			(xy 81.2800 87.6300)
+			(xy 83.8200 87.6300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "84b7f86c-8468-5f61-af10-641bae6e2d85")
+	)
+	(wire
+		(pts
+			(xy 30.4800 123.1900)
+			(xy 27.9400 123.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a6c71a65-a1ed-52fe-8a91-269a0dfac381")
+	)
+	(wire
+		(pts
+			(xy 45.7200 123.1900)
+			(xy 48.2600 123.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "6acb7574-b947-5515-94bd-70d952784f81")
+	)
+	(wire
+		(pts
+			(xy 417.8300 242.5700)
+			(xy 415.2900 242.5700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a89452c4-85a6-5d6b-90ad-287e2b5ece3f")
+	)
+	(wire
+		(pts
+			(xy 433.0700 242.5700)
+			(xy 435.6100 242.5700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "70814c98-48ab-52d6-b5de-44b0bff7b570")
+	)
+	(wire
+		(pts
+			(xy 68.5800 288.2900)
+			(xy 71.1200 288.2900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "907b9554-67c2-5753-ba8f-01bdfafe49f0")
+	)
+	(wire
+		(pts
+			(xy 236.2200 101.6000)
+			(xy 233.6800 101.6000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c84d18f3-0cb6-5f7b-a51e-32ce4f356d2e")
+	)
+	(wire
+		(pts
+			(xy 236.2200 104.1400)
+			(xy 233.6800 104.1400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "2fb77df1-ea7c-5a12-b675-9319141774e6")
+	)
+	(wire
+		(pts
+			(xy 236.2200 106.6800)
+			(xy 233.6800 106.6800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "936e7bce-34c8-5ae6-a0c7-570ff0303834")
+	)
+	(wire
+		(pts
+			(xy 261.6200 107.9500)
+			(xy 264.1600 107.9500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d9258824-1540-5b67-ad77-dca195f49876")
+	)
+	(wire
+		(pts
+			(xy 261.6200 105.4100)
+			(xy 264.1600 105.4100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "24353fe7-0386-587d-8a8b-b42e58281ebb")
+	)
+	(wire
+		(pts
+			(xy 261.6200 102.8700)
+			(xy 264.1600 102.8700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "4ccfc412-bc0e-5b7f-94f3-1291d4bfed1c")
+	)
+	(wire
+		(pts
+			(xy 236.2200 109.2200)
+			(xy 233.6800 109.2200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9472691a-5f78-5ea5-93e3-711e7fc3c42f")
+	)
+	(wire
+		(pts
+			(xy 236.2200 165.1000)
+			(xy 233.6800 165.1000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "6eafcd76-71ae-54c8-a952-88d0f35741c9")
+	)
+	(wire
+		(pts
+			(xy 236.2200 167.6400)
+			(xy 233.6800 167.6400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "0864f38b-7709-5ace-8a20-34eabe95ee87")
+	)
+	(wire
+		(pts
+			(xy 236.2200 170.1800)
+			(xy 233.6800 170.1800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "115a12bc-4e63-5f7b-bdc1-07ee09bc7cd7")
+	)
+	(wire
+		(pts
+			(xy 261.6200 171.4500)
+			(xy 264.1600 171.4500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3bf7e682-bfbf-5b62-9ac2-4375eae5c811")
+	)
+	(wire
+		(pts
+			(xy 261.6200 168.9100)
+			(xy 264.1600 168.9100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "99ecf51d-7181-5630-ae07-06335f1c90a6")
+	)
+	(wire
+		(pts
+			(xy 261.6200 166.3700)
+			(xy 264.1600 166.3700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "eef4368a-0663-5cec-a121-d5095559da03")
+	)
+	(wire
+		(pts
+			(xy 236.2200 172.7200)
+			(xy 233.6800 172.7200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "f71b72b7-f2f9-56d8-9fb2-ddf54cafcc04")
+	)
+	(wire
+		(pts
+			(xy 231.1400 287.0200)
+			(xy 228.6000 287.0200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "dd765484-a946-52e2-939f-ed7f389af7c7")
+	)
+	(wire
+		(pts
+			(xy 231.1400 289.5600)
+			(xy 228.6000 289.5600)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a75ac60d-e91c-5a33-86be-810e648cc89d")
+	)
+	(wire
+		(pts
+			(xy 231.1400 292.1000)
+			(xy 228.6000 292.1000)
+		)
+		(stroke (width 0) (type default))
+		(uuid "3ddf1f61-06c7-5230-85bf-133fe1108b94")
+	)
+	(wire
+		(pts
+			(xy 256.5400 293.3700)
+			(xy 259.0800 293.3700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "d744fb3b-3db3-5f4b-a761-c76b2d2a5a53")
+	)
+	(wire
+		(pts
+			(xy 256.5400 290.8300)
+			(xy 259.0800 290.8300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c80b7667-a992-5623-b3f9-6089ecc8cad1")
+	)
+	(wire
+		(pts
+			(xy 231.1400 294.6400)
+			(xy 228.6000 294.6400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c8cafe13-e323-5c6c-90a8-fbf943163585")
+	)
+	(wire
+		(pts
+			(xy 459.7400 237.4900)
+			(xy 457.2000 237.4900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "cfd579b9-1e89-5711-ae2b-ec7d21837348")
+	)
+	(wire
+		(pts
+			(xy 472.4400 246.3800)
+			(xy 472.4400 248.9200)
+		)
+		(stroke (width 0) (type default))
+		(uuid "63c4f7c7-c70c-5ad1-89dc-f413bda39224")
+	)
+	(wire
+		(pts
+			(xy 485.1400 237.4900)
+			(xy 487.6800 237.4900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "a04c7bab-1243-5490-b8d1-ca4af28d0923")
+	)
+	(wire
+		(pts
+			(xy 85.0900 118.1100)
+			(xy 82.5500 118.1100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "983d0d8d-514b-55eb-8834-b3ce221fe4ff")
+	)
+	(wire
+		(pts
+			(xy 107.9500 128.2700)
+			(xy 110.4900 128.2700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "aaeff3e0-7156-5994-9e41-9a2e7162f34a")
+	)
+	(wire
+		(pts
+			(xy 107.9500 123.1900)
+			(xy 110.4900 123.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "35c130fb-480b-53fd-bad1-9ad7c63f90c4")
+	)
+	(wire
+		(pts
+			(xy 107.9500 120.6500)
+			(xy 110.4900 120.6500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5604e6f2-48b5-5b2f-87dc-6191783fc1c7")
+	)
+	(wire
+		(pts
+			(xy 107.9500 118.1100)
+			(xy 110.4900 118.1100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "6e4f8eaa-b7fc-5a8c-81aa-100a81a5e436")
+	)
+	(wire
+		(pts
+			(xy 85.0900 120.6500)
+			(xy 82.5500 120.6500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "b71882b3-acfa-5312-b8a0-3d543126c082")
+	)
+	(wire
+		(pts
+			(xy 85.0900 123.1900)
+			(xy 82.5500 123.1900)
+		)
+		(stroke (width 0) (type default))
+		(uuid "e4f7ec76-fcfe-5424-85bf-e24fb09e9406")
+	)
+	(wire
+		(pts
+			(xy 85.0900 125.7300)
+			(xy 82.5500 125.7300)
+		)
+		(stroke (width 0) (type default))
+		(uuid "c793f223-7d16-53aa-9ceb-2a0aec4249b5")
+	)
+	(wire
+		(pts
+			(xy 85.0900 128.2700)
+			(xy 82.5500 128.2700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "cda76c36-a043-586d-a06b-831eed117915")
+	)
+	(wire
+		(pts
+			(xy 85.0900 130.8100)
+			(xy 82.5500 130.8100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "9122bee5-0624-5ac6-8385-701bcddddd30")
+	)
+	(wire
+		(pts
+			(xy 85.0900 133.3500)
+			(xy 82.5500 133.3500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5b227077-83c8-590e-943c-9dff0196e201")
+	)
+	(wire
+		(pts
+			(xy 107.9500 133.3500)
+			(xy 110.4900 133.3500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "f48ef556-56df-5e9d-9861-f7e612244483")
+	)
+	(wire
+		(pts
+			(xy 107.9500 130.8100)
+			(xy 110.4900 130.8100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "5c9703cc-397e-54b5-b091-ec6f11b40fd7")
+	)
+	(wire
+		(pts
+			(xy 267.9700 229.8700)
+			(xy 265.4300 229.8700)
+		)
+		(stroke (width 0) (type default))
+		(uuid "31f93709-059a-5741-955c-167463c85d23")
+	)
+	(wire
+		(pts
+			(xy 288.2900 233.6800)
+			(xy 290.8300 233.6800)
+		)
+		(stroke (width 0) (type default))
+		(uuid "7245b944-bf02-5da5-9dec-153b2ecb0f89")
+	)
+	(wire
+		(pts
+			(xy 288.2900 231.1400)
+			(xy 290.8300 231.1400)
+		)
+		(stroke (width 0) (type default))
+		(uuid "8201a96c-f9da-5177-adbb-8e6fb0964a97")
+	)
+	(wire
+		(pts
+			(xy 267.9700 234.9500)
+			(xy 265.4300 234.9500)
+		)
+		(stroke (width 0) (type default))
+		(uuid "dd2f8278-379b-558c-ab74-a868f1147627")
+	)
+	(wire
+		(pts
+			(xy 267.9700 232.4100)
+			(xy 265.4300 232.4100)
+		)
+		(stroke (width 0) (type default))
+		(uuid "1cd64988-2b3b-5cc0-9ec1-e7ea3c35c850")
+	)
+	(global_label "HALF_VCC"
+		(shape passive)
+		(at 147.3200 354.3300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "9b4a3364-29ea-585c-ac6d-acb2f99700b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 147.3200 354.3300 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$22336"
+		(shape passive)
+		(at 240.0300 41.9100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "8e29fb08-6dbe-5965-a94e-49b2282b19ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.0300 41.9100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 265.4300 45.7200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "234f526d-cb89-5f98-b95b-8359aa746f88")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.4300 45.7200 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 265.4300 43.1800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e628cc08-7983-5525-8cf1-173611ccf446")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.4300 43.1800 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 240.0300 46.9900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "6d5d65e0-b007-506c-bdea-4f17878e6d81")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.0300 46.9900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 240.0300 44.4500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "59be6c9f-38ab-513a-828b-4770bf3c5d5d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 240.0300 44.4500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_IN"
+		(shape passive)
+		(at 443.2300 257.8100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "a7dedfa5-7f17-5535-bbb4-f0001770ea2c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 443.2300 257.8100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$15374"
+		(shape passive)
+		(at 236.2200 88.9000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "472e3bfb-1979-563e-b7b3-18b8b1f5019f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.2200 88.9000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_IN"
+		(shape passive)
+		(at 256.5400 88.9000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "a61b76e7-2c75-5b7c-859e-42fc7e087a29")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.5400 88.9000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$16062"
+		(shape passive)
+		(at 236.2200 152.4000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "36a76d0d-8386-5082-82a6-1bcc10c239b6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.2200 152.4000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_IN"
+		(shape passive)
+		(at 256.5400 152.4000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "f5337612-2e14-5cca-aa0d-4fe4804f2338")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.5400 152.4000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$15380"
+		(shape passive)
+		(at 226.0600 134.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "8eabf428-4e79-547f-bf26-fd3c30390055")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.0600 134.6200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16059"
+		(shape passive)
+		(at 246.3800 134.6200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "6bf750c7-697f-5380-ab7c-f6e6bbb33caa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.3800 134.6200 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$16064"
+		(shape passive)
+		(at 236.2200 185.4200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "88437a88-5a46-5f5d-9469-db07046d14e5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 236.2200 185.4200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_OUT"
+		(shape passive)
+		(at 256.5400 185.4200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "9a590679-9739-559d-bbd6-aa68f82bd371")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 256.5400 185.4200 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$16065"
+		(shape passive)
+		(at 220.9800 208.2800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "c5224cf8-1a03-54b8-8968-5bb175eaa3ea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 220.9800 208.2800 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$17006"
+		(shape passive)
+		(at 241.3000 208.2800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "1a674e35-5c8e-58a6-bc3c-9e29ce7ed0c0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 241.3000 208.2800 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "HALF_VCC"
+		(shape passive)
+		(at 113.0300 370.8400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "0131b2de-0fa0-52f8-b3ba-592ebf58dbd1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 113.0300 370.8400 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 133.3500 370.8400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "3dae7b61-e309-548d-9b9e-a8a4bdb9e8c5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 133.3500 370.8400 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "HALF_VCC"
+		(shape passive)
+		(at 130.8100 378.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "4310bdb6-4b6c-5000-9bdf-47a16146eed4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 130.8100 378.4600 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 151.1300 378.4600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "48255e2c-180c-5824-8614-d114bd1765b1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 151.1300 378.4600 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$22336"
+		(shape passive)
+		(at 226.0600 71.1200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "5972c428-1097-5f50-90da-e56cf5ff2c58")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 226.0600 71.1200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$15375"
+		(shape passive)
+		(at 246.3800 71.1200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "eaed281a-977d-593c-9fca-086ef2b212b7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 246.3800 71.1200 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$15378"
+		(shape passive)
+		(at 234.9500 121.9200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "bedc4bfe-be93-51b6-bde6-fee3ca1081e6")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 234.9500 121.9200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_OUT"
+		(shape passive)
+		(at 255.2700 121.9200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "c972d6e3-9359-5695-845f-3941cbbc6a22")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 255.2700 121.9200 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 251.4600 256.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "dc9231e4-3b6d-5317-a11a-2fd3c0d95849")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.4600 256.5400 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$17003"
+		(shape passive)
+		(at 271.7800 256.5400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "4dd8c147-cd62-5711-b282-51113504c8be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.7800 256.5400 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2472"
+		(shape passive)
+		(at 101.6000 146.0500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "b59a5dfb-1adf-5232-b277-4c4c30c06b50")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6000 146.0500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 121.9200 146.0500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "b18d2872-f371-5c86-a4ab-1f663ce5a3f2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.9200 146.0500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_ANT"
+		(shape passive)
+		(at 46.9900 152.4000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "57f2d4d7-655e-595d-a7de-8f8d9650686b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.9900 152.4000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1611"
+		(shape passive)
+		(at 67.3100 152.4000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "90d96171-c7f4-5114-9b0f-738889d02bd3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.3100 152.4000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 46.9900 139.7000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "27d58e0c-3025-52d0-a3f6-81ace5f721ad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.9900 139.7000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1701"
+		(shape passive)
+		(at 67.3100 139.7000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "8f989bbd-4404-5855-b564-8efc7a522028")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.3100 139.7000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 52.0700 95.2500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "4d665a5b-38e7-5a4b-98c2-a79e3278f515")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.0700 95.2500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1054"
+		(shape passive)
+		(at 72.3900 95.2500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "1411b248-a0db-5282-b9b0-fc0c7d300900")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.3900 95.2500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 52.0700 73.6600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "cbfd7ddc-2aec-5e0b-a2d6-c416eda34fd2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 52.0700 73.6600 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+3V3"
+		(shape passive)
+		(at 72.3900 73.6600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "71855832-a8be-55b4-b601-e6ae970c3c75")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 72.3900 73.6600 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 46.9900 127.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "465c436c-4123-5ec2-833c-7bd0016ac75b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.9900 127.0000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1694"
+		(shape passive)
+		(at 67.3100 127.0000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "9e87bcb0-f733-5e56-a7ce-01d6f2f39ea4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.3100 127.0000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 101.6000 110.4900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "fcb89ff3-f7fc-544e-9e86-062239398f23")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 101.6000 110.4900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$2458"
+		(shape passive)
+		(at 121.9200 110.4900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e3c082e1-f7af-50b5-b525-db05ecb6a521")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 121.9200 110.4900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 46.9900 114.3000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "c9c89520-7f2d-53ee-8104-95542d4673fc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 46.9900 114.3000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1603"
+		(shape passive)
+		(at 67.3100 114.3000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "1f33b840-1743-559a-8668-d811b1bb4250")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 67.3100 114.3000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$16013"
+		(shape passive)
+		(at 237.4900 328.9300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "bbc0b2cb-e5d1-5fcf-af3a-ab8bf9b1e2ea")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 237.4900 328.9300 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16999"
+		(shape passive)
+		(at 257.8100 328.9300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "0715e83d-4cef-5fd5-881e-c4b3ce1221be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 257.8100 328.9300 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 438.1500 205.7400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "6db6205a-e472-50c2-889e-cdca50105195")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 438.1500 205.7400 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+5V_AMP"
+		(shape passive)
+		(at 458.4700 205.7400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "978c689c-cc3a-5c04-9b6d-dfdb90107ff3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 458.4700 205.7400 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 443.2300 215.9000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "9e4993ac-2ee9-5929-9467-ab6b73b9573b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 443.2300 215.9000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+5V_AMP"
+		(shape passive)
+		(at 463.5500 215.9000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "01565a43-2458-5577-b33a-ae93dfbfe669")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 463.5500 215.9000 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 438.1500 226.0600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "a408d63c-eba9-57a0-9703-678ca8e1ab25")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 438.1500 226.0600 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+5V_AMP"
+		(shape passive)
+		(at 458.4700 226.0600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "15e3bb86-4a2d-5d57-9959-e24b7b73f9a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 458.4700 226.0600 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_ANT"
+		(shape passive)
+		(at 71.1200 321.3100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "ad748c3e-6638-5b1b-8788-a8797eeef559")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.1200 321.3100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_IN"
+		(shape passive)
+		(at 401.3200 259.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "d72796bc-a5ad-5f66-8f05-aab227d62ae4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 401.3200 259.0800 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$31361"
+		(shape passive)
+		(at 421.6400 259.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "23754d9c-d836-574b-82f3-f6ee357ab618")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 421.6400 259.0800 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_OUT"
+		(shape passive)
+		(at 469.9000 259.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "dddc31aa-5f05-5d76-9213-d699d5194b07")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 469.9000 259.0800 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+5V_AMP"
+		(shape passive)
+		(at 490.2200 259.0800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "735ca23b-0ce2-510b-9c0d-acdbb93bf7be")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 490.2200 259.0800 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "FILTER_RF_N"
+		(shape passive)
+		(at 251.4600 365.7600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "f4996bac-0e8f-5e50-afcf-cb0427bd625f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.4600 365.7600 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "HALF_VCC"
+		(shape passive)
+		(at 271.7800 360.6800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "c86c7f1e-e003-515b-9ed7-977485218acb")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.7800 360.6800 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "FILTER_RF_P"
+		(shape passive)
+		(at 271.7800 363.2200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e066920c-b18a-5784-b900-7b472d3bd947")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 271.7800 363.2200 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 251.4600 363.2200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "3e5a84f3-9379-5bba-a6ae-95efa2608fa2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.4600 363.2200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16013"
+		(shape passive)
+		(at 251.4600 360.6800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "3315102e-8160-5049-a7be-7961163dd2cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 251.4600 360.6800 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "MAGNITUDE"
+		(shape passive)
+		(at 167.6400 105.4100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "b3c17f83-f676-55b8-a653-c9d4632fa5d1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 167.6400 105.4100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "PHASE"
+		(shape passive)
+		(at 170.1800 148.5900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "0f28a179-bab2-5f57-a0ba-827daf746134")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.1800 148.5900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$4060"
+		(shape passive)
+		(at 459.7400 179.0700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "a05f8ec8-b5d1-53db-942d-2534375e99ce")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 459.7400 179.0700 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+5V_BOOST"
+		(shape passive)
+		(at 459.7400 181.6100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "ef79496d-48c4-5659-b626-b198b9cf0b17")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 459.7400 181.6100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$28948"
+		(shape passive)
+		(at 480.0600 180.3400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "c947584a-6798-5a95-b94d-e846dd5c99fe")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 480.0600 180.3400 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "+5V_BOOST"
+		(shape passive)
+		(at 448.3100 171.4500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "2fa82c93-4bce-58a8-8b8e-223a35038281")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 448.3100 171.4500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$4060"
+		(shape passive)
+		(at 468.6300 171.4500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e4ffccb4-63fd-51b3-9e66-035a7ee71e19")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 468.6300 171.4500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "+5V_AMP"
+		(shape passive)
+		(at 447.0400 194.3100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "33bc6ff4-1095-5216-9ffe-ebd36907becd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 447.0400 194.3100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$28948"
+		(shape passive)
+		(at 467.3600 194.3100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e55543d9-ec13-5434-9640-e8b72e57ea04")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 467.3600 194.3100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 397.5100 234.9500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "f7cfeff0-76fa-5ddd-98ed-f76527dfaf26")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 397.5100 234.9500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$31361"
+		(shape passive)
+		(at 417.8300 234.9500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "d62d92f4-dc19-5f93-84a9-cb5848a0492c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 417.8300 234.9500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "AMP_POWER"
+		(shape passive)
+		(at 425.4500 173.9900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "4371e61e-a064-5dfa-a4dc-19628940cf36")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 425.4500 173.9900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$4060"
+		(shape passive)
+		(at 445.7700 173.9900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "34848ae5-2c77-56fe-8df2-918d90b5f69c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 445.7700 173.9900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$598"
+		(shape passive)
+		(at 63.5000 250.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "d3a12d39-e984-5cb2-af27-b0d5eeef8bb4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5000 250.1900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_IN"
+		(shape passive)
+		(at 83.8200 250.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "567d13f6-dcae-55f3-9aad-7e7ad9918a28")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.8200 250.1900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_OUT"
+		(shape passive)
+		(at 93.9800 247.6500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "860e7721-c9ce-5a40-a46d-be43cc7b3f6a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 93.9800 247.6500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_IN"
+		(shape passive)
+		(at 114.3000 247.6500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "6f31f4bd-589d-5932-93eb-35e87d1f3aee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 114.3000 247.6500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 63.5000 273.0500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "e49315de-afbe-5e29-8cdc-793292901888")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5000 273.0500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$598"
+		(shape passive)
+		(at 83.8200 273.0500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "cf1d8483-2d09-5373-8dd2-e9012a7e7f3f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.8200 273.0500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 68.5800 298.4500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "dac7c122-4392-5a92-8c63-e8ea9d3fc25e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.5800 298.4500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$598"
+		(shape passive)
+		(at 88.9000 298.4500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "53334b34-eb13-5d82-8049-d7eb11aa5a47")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.9000 298.4500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_ANT"
+		(shape passive)
+		(at 68.5800 311.1500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "a0025fb2-2979-538a-8c2e-72513182dacc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 68.5800 311.1500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_OUT"
+		(shape passive)
+		(at 88.9000 311.1500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "dc06bdcf-3aaf-5073-bf18-6412444f0f86")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 88.9000 311.1500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "HALF_VCC"
+		(shape passive)
+		(at 99.0600 359.4100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "f5dcde8e-d653-5d90-938d-b2b444508609")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.0600 359.4100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+3V3"
+		(shape passive)
+		(at 119.3800 359.4100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "259035db-e9cc-52c2-92b3-21401aaa2781")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 119.3800 359.4100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 95.2500 379.7300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "522a45e0-399e-525f-8c1f-6b7cca30f91c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 95.2500 379.7300 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "HALF_VCC"
+		(shape passive)
+		(at 115.5700 379.7300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "b9d0c439-d992-5041-b5c0-3ce93e40352a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 115.5700 379.7300 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 33.0200 161.2900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "4e185811-418b-53a3-a1e4-032bf24e0d79")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 33.0200 161.2900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "RF_ANT"
+		(shape passive)
+		(at 53.3400 161.2900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "396be18e-3191-5cc4-a89a-4b5d43de82d7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.3400 161.2900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2881"
+		(shape passive)
+		(at 146.0500 135.8900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "63d9705c-2e5b-5c47-a1a4-a550d494f51c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 146.0500 135.8900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "PHASE"
+		(shape passive)
+		(at 166.3700 135.8900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "21e646b5-7ac9-52cd-8858-9190a8b90727")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 166.3700 135.8900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2878"
+		(shape passive)
+		(at 128.2700 143.5100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "35a1c6ba-b8eb-537f-a027-544cc427a4d5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.2700 143.5100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$2881"
+		(shape passive)
+		(at 148.5900 143.5100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "176cbd9f-968d-5970-9aa6-a8bdf0fdea5e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.5900 143.5100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$596"
+		(shape passive)
+		(at 148.5900 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "b5f3b80d-57d5-5dda-a7e7-5051152f28dd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.5900 123.1900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "MAGNITUDE"
+		(shape passive)
+		(at 168.9100 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "a7c0503b-648c-596f-94ee-4abdafb2cbfa")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 168.9100 123.1900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2891"
+		(shape passive)
+		(at 128.2700 125.7300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "fb5a2ad5-22f2-583e-b910-4ad169c3b816")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 128.2700 125.7300 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$596"
+		(shape passive)
+		(at 148.5900 125.7300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "898fa2dc-ff6e-58f2-8ab7-b217ecef151c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 148.5900 125.7300 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$1054"
+		(shape passive)
+		(at 63.5000 87.6300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "44a952d5-b52b-5c20-8819-427ddd237025")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 63.5000 87.6300 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+3V3"
+		(shape passive)
+		(at 83.8200 87.6300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "d641e2e3-35b8-5f92-b5a7-065fc3682461")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 83.8200 87.6300 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 27.9400 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "c7b4b9cc-b7f0-59f1-9e2f-226cf940e666")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 27.9400 123.1900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 48.2600 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "12650e7f-5655-5895-b5dd-b9ee11eacb9f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 48.2600 123.1900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$31361"
+		(shape passive)
+		(at 415.2900 242.5700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "9ded23fe-48b1-53d9-ab64-7b8d5d49b145")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 415.2900 242.5700 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "+5V_AMP"
+		(shape passive)
+		(at 435.6100 242.5700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "05c1c052-008d-554a-8514-f9b754d75570")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 435.6100 242.5700 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 71.1200 288.2900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "3364a1a8-047a-57ca-bd86-f78884f41a04")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 71.1200 288.2900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$15375"
+		(shape passive)
+		(at 233.6800 101.6000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "f97b4516-7eb4-5bdb-aa31-a0009ead96af")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 101.6000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "AMP_SWITCH_B"
+		(shape passive)
+		(at 233.6800 104.1400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "0f0468fd-8624-5853-bb63-be13de4159e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 104.1400 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$15374"
+		(shape passive)
+		(at 233.6800 106.6800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "baecd22a-76b7-5f8b-a11c-5cbaff559fee")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 106.6800 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$15378"
+		(shape passive)
+		(at 264.1600 107.9500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "39af6b39-eb79-5fb0-b736-cc23a65adb2b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.1600 107.9500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "AMP_SWITCH_A"
+		(shape passive)
+		(at 264.1600 105.4100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "526b3625-d2c1-55f8-98d8-9a1a1cbfa0f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.1600 105.4100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$15380"
+		(shape passive)
+		(at 264.1600 102.8700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "3bed9993-83a3-5c1a-b523-8fd8b3c46acd")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.1600 102.8700 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 233.6800 109.2200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "c561984d-f609-568a-a487-a3300ab7f463")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 109.2200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16059"
+		(shape passive)
+		(at 233.6800 165.1000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "8dd5fcb6-a1f0-51a3-8dd7-4c35d396b0f5")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 165.1000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_SWITCH_B"
+		(shape passive)
+		(at 233.6800 167.6400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "6f98e500-3524-5f93-b625-d0707bff345d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 167.6400 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16062"
+		(shape passive)
+		(at 233.6800 170.1800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "198100b2-1807-5832-a240-0d268b942df4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 170.1800 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16064"
+		(shape passive)
+		(at 264.1600 171.4500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "0c8cddc5-c8e8-5e96-b1ca-d43cb0b8b291")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.1600 171.4500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "IMP_BRIDGE_SWITCH_A"
+		(shape passive)
+		(at 264.1600 168.9100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "3f973d95-97ca-5d88-8300-08186291c123")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.1600 168.9100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$16065"
+		(shape passive)
+		(at 264.1600 166.3700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "c9dfb355-5e9d-5595-8947-190c4f640760")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 264.1600 166.3700 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 233.6800 172.7200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "c57799d4-2005-5a79-ac2c-83b69f4ba26d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 233.6800 172.7200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$17006"
+		(shape passive)
+		(at 228.6000 287.0200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "afa25a5b-6094-5737-80f1-58029c5a529c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6000 287.0200 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "TX_RF_SWITCH_B"
+		(shape passive)
+		(at 228.6000 289.5600 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "28713e7b-af82-57dc-87c9-b549697246ec")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6000 289.5600 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$17003"
+		(shape passive)
+		(at 228.6000 292.1000 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "0c29a8b6-fb4a-509b-b1c7-f3cc0c663420")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6000 292.1000 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$16999"
+		(shape passive)
+		(at 259.0800 293.3700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "0882d80d-2eaf-54a8-ad13-9c60188c53b4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.0800 293.3700 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "TX_RF_SWITCH_A"
+		(shape passive)
+		(at 259.0800 290.8300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "b0d118d1-bf89-5154-8b7b-71c2a23dc642")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.0800 290.8300 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 228.6000 294.6400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "5f073be5-7aa2-5137-8efa-cd7f0b47d126")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 228.6000 294.6400 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_IN"
+		(shape passive)
+		(at 457.2000 237.4900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "4669ef59-8fab-5750-9751-48e12c384ba9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 457.2000 237.4900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 472.4400 248.9200 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify center top))
+		(uuid "f3e670a7-6b31-587d-86a2-698e23a467e0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 472.4400 248.9200 0)
+			(effects (font (size 1.27 1.27)) (justify center top) (hide yes))
+		)
+	)
+	(global_label "RF_AMP_OUT"
+		(shape passive)
+		(at 487.6800 237.4900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "4ecfe5cc-e5af-5483-acaa-f1c051f72cdf")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 487.6800 237.4900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 118.1100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "aff8ac33-e347-58da-abf7-cecc3455c667")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 118.1100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$2878"
+		(shape passive)
+		(at 110.4900 128.2700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "15b299f4-a147-56c7-9071-f202eeb1af69")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.4900 128.2700 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2891"
+		(shape passive)
+		(at 110.4900 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "f06e8c59-282c-5fd2-a244-6ab63348e576")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.4900 123.1900 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$596"
+		(shape passive)
+		(at 110.4900 120.6500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "8cfb0ab7-3bb4-5cac-bd36-2a0aef40c390")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.4900 120.6500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2458"
+		(shape passive)
+		(at 110.4900 118.1100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "9e3f102a-26de-5a9f-8536-183613e73857")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.4900 118.1100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$1603"
+		(shape passive)
+		(at 82.5500 120.6500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "176d0b4a-9678-55f8-a88b-a3b113d46954")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 120.6500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1694"
+		(shape passive)
+		(at 82.5500 123.1900 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "ef522e95-a17d-5333-aff8-63db8fde7bae")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 123.1900 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1054"
+		(shape passive)
+		(at 82.5500 125.7300 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "e7570c8b-e673-5f74-8a7d-b8adb2612031")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 125.7300 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1701"
+		(shape passive)
+		(at 82.5500 128.2700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "ab808fa5-f59b-5c0b-906b-24506f89f5f7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 128.2700 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$1611"
+		(shape passive)
+		(at 82.5500 130.8100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "e4ed26dd-740d-5dde-83a2-5ff3034db51c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 130.8100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 82.5500 133.3500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "0626327a-307f-58c9-9767-804ef557c4c1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 82.5500 133.3500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "$$$2472"
+		(shape passive)
+		(at 110.4900 133.3500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "8e98b8d5-1d4f-5134-a0ef-3b9b18735062")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.4900 133.3500 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "$$$2881"
+		(shape passive)
+		(at 110.4900 130.8100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "da5d4fba-41dc-5801-b809-34159c925d30")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 110.4900 130.8100 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "RF_REF"
+		(shape passive)
+		(at 265.4300 229.8700 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "4b3fed16-e090-5d6d-a80e-2571f125c780")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.4300 229.8700 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 290.8300 233.6800 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e70c9cdb-b1da-548d-bcfe-7dad287b1c6c")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 290.8300 233.6800 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 290.8300 231.1400 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify left))
+		(uuid "e3366573-b62b-541b-bbd8-591b17e2f5f0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 290.8300 231.1400 0)
+			(effects (font (size 1.27 1.27)) (justify left) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 265.4300 234.9500 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "2b72923d-a829-53d7-bc34-f69fd2414c36")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.4300 234.9500 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 265.4300 232.4100 0)
+		(fields_autoplaced yes)
+		(effects (font (size 1.0 1.0)) (justify right))
+		(uuid "00f09a9c-6b7e-5e47-a254-2b4c82dc9175")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 265.4300 232.4100 0)
+			(effects (font (size 1.27 1.27)) (justify right) (hide yes))
+		)
+	)
+)
